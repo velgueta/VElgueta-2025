@@ -451,24 +451,24 @@ def compare_detection_times(unique_detections_df, matched_files_with_locations, 
 
     original_dates = [pd.to_datetime(item['original_date']) for item in matched_files_with_locations]
 
-    # Inicializar una columna para los resultados de las coincidencias
-    unique_detections_df['Match-PNSN'] = 'No'  # Todos inicializados a 'No'
+    # Create a column for the match results
+    unique_detections_df['Match-PNSN'] = 'No'  # all start as 'No'
     
-    # Iterar sobre cada tiempo de detección única
+    # Loop over each unique detection time
     for index, row in unique_detections_df.iterrows():
         detection_time = pd.to_datetime(row['Unique Detection Time (UTC)'])
-        has_match = False  # Indicador para detectar si se encontró alguna coincidencia
+        has_match = False  # flag: True if a match was found
 
-        # Comparar cada tiempo de detección con todas las fechas originales
+        # Compare each detection time with all the original dates
         for original_date in original_dates:
             if abs((detection_time - original_date).total_seconds()) <= 10:
                 has_match = True
-                break  # Salir del bucle si se encuentra una coincidencia
+                break  # stop when a match is found
 
-        # Actualizar el DataFrame con el resultado de la coincidencia
+        # Update the DataFrame with the match result
         unique_detections_df.at[index, 'Match-PNSN'] = 'Yes' if has_match else 'No'
 
-    # Guardar el DataFrame actualizado en el directorio existente
+    # Save the updated DataFrame in the existing directory
     output_csv_path = os.path.join(output_directory, 'resulting_detections.csv')
     unique_detections_df.to_csv(output_csv_path, index=False)
     

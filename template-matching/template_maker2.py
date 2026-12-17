@@ -85,7 +85,7 @@ def process_files_to_cut(found_files, original_dates, files_folder_path, output_
         data_file_path = os.path.join(files_folder_path, file_name)
 
         try:
-            # Incrementar chan_max en 1 para incluir el último canal
+            # Add 1 to chan_max to include the last channel
             data, timestamps = load_file_data(data_file_path, chan_min, chan_max + 1)
             print(f"Loaded data shape: {data.shape} for file {file_name}")
 
@@ -94,7 +94,7 @@ def process_files_to_cut(found_files, original_dates, files_folder_path, output_
             start_date = datetime.strptime(original_date, "%Y-%m-%d %H:%M:%S.%f") + timedelta(seconds=1)
             end_date = start_date + timedelta(seconds=template_size)
 
-            # Si el template necesario es mayor que el tiempo restante en el archivo, concatenar el siguiente archivo
+            # If the template is longer than the time left in the file, append the next file
             if timestamps_utc[-1] < end_date:
                 next_file_path = find_next_file(data_file_path)
                 if os.path.exists(next_file_path):
@@ -122,7 +122,7 @@ def process_files_to_cut(found_files, original_dates, files_folder_path, output_
                 output_file.create_dataset('Acquisition/Raw[0]/RawDataTime', data=cut_timestamps)
 
         except Exception as e:
-            print(f"Error procesando archivo {file_name}: {e}")
+            print(f"Error processing file {file_name}: {e}")
 
             
 #Example of how to use process_file
