@@ -37,7 +37,7 @@ Open a notebook from the table and choose **Run All**. Figures are written to `f
 
 | Figure | Code | Status |
 | --- | --- | --- |
-| 1a Cable and stations | `notebooks/Locate_Cable_Paradise-Ashford.ipynb` (channel locations) | Map code not included |
+| 1a Cable orientation | `notebooks/Locate_Cable_Paradise-Ashford.ipynb` | From CSV (without the satellite background and labels) |
 | 1b Seismicity | `notebooks/Map_seisRainier.ipynb` | From CSV (downloads topography) |
 | 2a, 2b Traffic, snowplow | | Needs waveforms, code not included |
 | 2c Bridge resonance | `bridge/resonances-computing.py`, `bridge/Bridge_plot.ipynb` | Needs waveforms |
@@ -46,19 +46,19 @@ Open a notebook from the table and choose **Run All**. Figures are written to `f
 | 5 Parameters along the cable | `notebooks/Fig5_S6_amplitudes_from_csv.ipynb` | Needs table `fig5_S6_channel_amplitudes.csv` |
 | 6 Detectability | `notebooks/LDA-plots.ipynb` | From CSV |
 | 7 ELEP picks | `notebooks/Phasepicking-plots.ipynb` | Needs waveforms |
-| 8 Template matching | `template-matching/` | Needs table (CC in time) and plotting code |
+| 8 Template matching | `notebooks/Fig8_template_matching_from_csv.ipynb` | Needs tables `fig8_cc_DAS.csv` and `fig8_cc_stations.csv` |
 | 9 Noise correlations | `cc/` | Needs waveforms, plotting code not included |
 | S1 Time calibration | `notebooks/CC-DASchannels-seismometers.ipynb` | Needs waveforms |
 | S2 Cable burial | | Diagram |
-| S3 Lag over time | `notebooks/CC-DASchannels-seismometers.ipynb` | Needs table (lag per event) |
-| S4 New event | | Needs waveforms, code not included |
+| S3 Lag over time | `notebooks/FigS3_lag_from_csv.ipynb` | Needs table `figS3_lag_times.csv` |
+| S4 New event | `template-matching/plot_new_event_S4.py` | Needs waveforms |
 | S5 DAS and stations, three months | `notebooks/FigS5_ML_TM_catalogs.ipynb` | From CSV |
 | S6 RMS amplitudes | `notebooks/Fig5_S6_amplitudes_from_csv.ipynb` | Needs table `fig5_S6_channel_amplitudes.csv` |
 | S7 Geological map | | Map from Fiske et al. (1964) |
 | S8 Lidar | `notebooks/LIdar-map.ipynb` | Needs lidar file |
 | S9 Surface event spectrogram | | Needs waveforms, code not included |
 
-`fig5_S6_channel_amplitudes.csv` is written by `notebooks/plotroad_plusamplitudes_revision_review.ipynb`, which reads the waveforms.
+`fig5_S6_channel_amplitudes.csv` is written by `notebooks/plotroad_plusamplitudes_revision_review.ipynb`, which reads the waveforms. The `fig8_cc_*.csv` tables are written by `template-matching/export_cc_timeseries.py`.
 
 ## Data
 
