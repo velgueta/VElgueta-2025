@@ -1,0 +1,99 @@
+{
+  "collection_date": "2026-12-17",
+  "server": "sermeq.ess.washington.edu",
+  "server_user": "velgueta",
+  "branch": "figures-csv-docs",
+  "base_commit": "a0e554cb60c087862258508b20e1e80be9c178b3",
+  "source_folders_read_only": true,
+  "raw_waveforms_copied": false,
+  "entries": [
+    {
+      "repository_path": "template-matching/server_sources/get_analysis_files.py",
+      "source_path": "/home/velgueta/notebooks/project_Mt-Rainier_DAS/Scripts/getanalisisfiles.py",
+      "source_sha256": "f69fd5af2b200e8a850fab0d9cc9ed41d5ca9015fdd39d8ed28aa5b9e60305ac",
+      "repository_sha256": "3bb90dcc462f242b873959b0b05a91b0a20a9665b874e726bf029e606aeeb7ab",
+      "transformation": "Removed comments and trailing whitespace. Renamed getanalisisfiles.py and its driver import to get_analysis_files.py. Translated one Spanish diagnostic message in template_maker2.py. Scientific parameters and calculations are unchanged.",
+      "status": "recovered server source snapshot; not executed",
+      "python_ast_unchanged_except_helper_import_diagnostic_and_docstring_whitespace": true
+    },
+    {
+      "repository_path": "template-matching/server_sources/main_template_matching_algorithm_julian.py",
+      "source_path": "/home/velgueta/notebooks/project_Mt-Rainier_DAS/Scripts/main_template_matching_algorithm-julian.py",
+      "source_sha256": "a3ad7273929242b21e20c68f9d3885dd0d73874d123b01dca6d3912390064234",
+      "repository_sha256": "2772f9e77a89104940323fe650e1b8abb4cbeb18b5d5d0eddd7e7d608ddaea56",
+      "transformation": "Removed comments and trailing whitespace. Renamed getanalisisfiles.py and its driver import to get_analysis_files.py. Translated one Spanish diagnostic message in template_maker2.py. Scientific parameters and calculations are unchanged.",
+      "status": "recovered server source snapshot; not executed",
+      "python_ast_unchanged_except_helper_import_diagnostic_and_docstring_whitespace": true
+    },
+    {
+      "repository_path": "template-matching/server_sources/templatematching.py",
+      "source_path": "/home/velgueta/notebooks/project_Mt-Rainier_DAS/Scripts/templatematching.py",
+      "source_sha256": "ad3ac274d4326076d71bb423168eb67fea2968a47afef8f6c7a2ee9998d53f31",
+      "repository_sha256": "3f4c14b2c900fb42d7c19ab09046abd536239ee1e88f23b3334b776275780657",
+      "transformation": "Removed comments and trailing whitespace. Renamed getanalisisfiles.py and its driver import to get_analysis_files.py. Translated one Spanish diagnostic message in template_maker2.py. Scientific parameters and calculations are unchanged.",
+      "status": "recovered server source snapshot; not executed",
+      "python_ast_unchanged_except_helper_import_diagnostic_and_docstring_whitespace": true
+    },
+    {
+      "repository_path": "template-matching/server_sources/template_maker2.py",
+      "source_path": "/home/velgueta/notebooks/project_Mt-Rainier_DAS/Scripts/template_maker2.py",
+      "source_sha256": "b2c2a80dfc12a10463485b89188ac177b998ff65a46018edae720705b9acc62b",
+      "repository_sha256": "df1c54f06113f3798705a349bf7fc1cfbdccc26e64d852de61958def430fa538",
+      "transformation": "Removed comments and trailing whitespace. Renamed getanalisisfiles.py and its driver import to get_analysis_files.py. Translated one Spanish diagnostic message in template_maker2.py. Scientific parameters and calculations are unchanged.",
+      "status": "recovered server source snapshot; not executed",
+      "python_ast_unchanged_except_helper_import_diagnostic_and_docstring_whitespace": true
+    },
+    {
+      "repository_path": "text-file/figS3_lag_times.csv",
+      "source_path": "/data/data4/veronica-scratch-rainier/shift-time/all-quakes-3months-nofilter-034.csv",
+      "source_sha256": "6f09fa9e17a16ccf90ebe38b0db268397fce2f2acc4cf286022b84a2e2ccae94",
+      "repository_sha256": "6f09fa9e17a16ccf90ebe38b0db268397fce2f2acc4cf286022b84a2e2ccae94",
+      "rows": 71,
+      "finite_median_lag_rows": 42,
+      "transformation": "Byte-identical copy under the expected plotting filename; no values filtered, estimated, or corrected.",
+      "status": "saved source table; final-figure filter selection remains unresolved"
+    },
+    {
+      "repository_path": "text-file/fig8_cc_stations.csv",
+      "source_path": "/data/data4/veronica-scratch-rainier/swarm_august2023/results_cc_seis_test_noisefloor/CC_5sec-tem_2023-08-23_21.00-2023-11-23_21.00/20230827T101023",
+      "source_type": "saved cc_*.npy correlation dictionaries, not waveforms",
+      "repository_sha256": "b85b932ce22f5d05173aeb4842ad57883ce7eab917fce8c99ac0b08d3a1edf22",
+      "bytes": 285612,
+      "plotting_rows": 8160,
+      "finite_input_windows": 1463482,
+      "threshold": 0.55,
+      "exporter": "template-matching/export_cc_timeseries.py",
+      "exporter_sha256": "63d4e93b7af6ac7e7d48331c48d5a7f59af2a2b0065ce9113ee19cac9a02a8a2",
+      "transformation": "Existing repository exporter: 30-minute minima/maxima and all windows >=0.55; existing timestamp and CC output formats retained.",
+      "status": "exported and verified against the remote output hash"
+    },
+    {
+      "repository_path": "notebooks/server_sources/Station_template_CC_plot.ipynb",
+      "source_path": "/home/velgueta/notebooks/RainierDas/TM-seismometerdata/templates-seismometers.ipynb",
+      "source_sha256": "32c4128af6ed596e20b6782180abece6e580e7c7aad9f8b3350c0176cc484ae3",
+      "source_cell_indices_zero_based": [
+        27
+      ],
+      "repository_sha256": "3246e30247feeca972af3865b037632183b8789c4cf621cb28b74a7ba3949e8f",
+      "transformation": "Extracted original CC-plot cell, cleared outputs, added English provenance, and redirected only output PNG into repository figures/.",
+      "status": "source syntax validated; no large-cache plot rerun"
+    }
+  ],
+  "validation": {
+    "checks": [
+      "All seven source/destination hashes verified; recovered Python ASTs match originals except documented import/diagnostic translation and docstring whitespace; source notebook schema and code syntax valid, outputs cleared.",
+      "CSV schema/content checks: 8,160 sorted finite station CC rows, 59 windows >=0.55; 71 lag rows, 42 finite medians. Both CSVs <5 MB.",
+      "FigS3_lag_from_csv.ipynb: all code cells executed successfully in a temporary repository copy; original scientific selections preserved.",
+      "FigS5_ML_TM_catalogs.ipynb: all code cells executed successfully in a temporary repository copy; original scientific selections preserved.",
+      "Figure 8 existing read_cc/panel functions executed for station CSV only: 58 threshold windows after excluding maximum/template. Full two-panel figure not run because DAS table is missing.",
+      "Final whitespace cleanup passed an additional AST equality check; git diff --cached --check passed."
+    ],
+    "raw_processing_executed": false,
+    "full_Figure8_executed": false,
+    "Fig5_S6_executed": false,
+    "known_missing_inputs": [
+      "text-file/fig8_cc_DAS.csv",
+      "text-file/fig5_S6_channel_amplitudes.csv"
+    ]
+  }
+}

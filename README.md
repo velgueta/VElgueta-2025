@@ -46,11 +46,11 @@ Open a notebook from the table and choose **Run All**. Figures are written to `f
 | 5 Parameters along the cable | `notebooks/Fig5_S6_amplitudes_from_csv.ipynb` | Needs table `fig5_S6_channel_amplitudes.csv` |
 | 6 Detectability | `notebooks/LDA-plots.ipynb` | From CSV |
 | 7 ELEP picks | `notebooks/Phasepicking-plots.ipynb` | Needs waveforms |
-| 8 Template matching | `notebooks/Fig8_template_matching_from_csv.ipynb` | Needs tables `fig8_cc_DAS.csv` and `fig8_cc_stations.csv` |
+| 8 Template matching | `notebooks/Fig8_template_matching_from_csv.ipynb` | Station CSV added; still needs `fig8_cc_DAS.csv` and verified DAS timestamp mapping |
 | 9 Noise correlations | `cc/` | Needs waveforms, plotting code not included |
 | S1 Time calibration | `notebooks/CC-DASchannels-seismometers.ipynb` | Needs waveforms |
 | S2 Cable burial | | Diagram |
-| S3 Lag over time | `notebooks/FigS3_lag_from_csv.ipynb` | Needs table `figS3_lag_times.csv` |
+| S3 Lag over time | `notebooks/FigS3_lag_from_csv.ipynb` | Saved source CSV added; final filter/point selection requires confirmation |
 | S4 New event | `template-matching/plot_new_event_S4.py` | Needs waveforms |
 | S5 DAS and stations, three months | `notebooks/FigS5_ML_TM_catalogs.ipynb` | From CSV |
 | S6 RMS amplitudes | `notebooks/Fig5_S6_amplitudes_from_csv.ipynb` | Needs table `fig5_S6_channel_amplitudes.csv` |
@@ -58,7 +58,14 @@ Open a notebook from the table and choose **Run All**. Figures are written to `f
 | S8 Lidar | `notebooks/LIdar-map.ipynb` | Needs lidar file |
 | S9 Surface event spectrogram | | Needs waveforms, code not included |
 
-`fig5_S6_channel_amplitudes.csv` is written by `notebooks/plotroad_plusamplitudes_revision_review.ipynb`, which reads the waveforms. The `fig8_cc_*.csv` tables are written by `template-matching/export_cc_timeseries.py`.
+`fig5_S6_channel_amplitudes.csv` is written by `notebooks/plotroad_plusamplitudes_revision_review.ipynb`, which reads the waveforms. The station `fig8_cc_stations.csv` table was exported with `template-matching/export_cc_timeseries.py`. That exporter requires self-describing CC dictionaries; the recovered legacy DAS arrays require a separately verified timestamp mapping.
+
+The 17 December server collection added the station CC table, a saved lag table,
+and the server TM driver/helper snapshot. See
+[`docs/server_recovery_report.md`](docs/server_recovery_report.md) for recovered
+files, original paths, unresolved figure dependencies and source/caption
+discrepancies. Scientific settings were preserved; the presence of a related
+working notebook does not certify it as the final submitted plotting version.
 
 ## Data
 
