@@ -1,0 +1,14 @@
+# Notebooks that start from CSV files
+numpy
+pandas
+scipy
+matplotlib
+seaborn
+scikit-learn
+pyproj
+pygmt        # Figure 1b only; needs GMT (conda install -c conda-forge pygmt)
+jupyterlab
+# Scripts that read waveforms
+h5py
+obspy
+tqdm
