@@ -34,8 +34,11 @@ server working notebook leaves it unset. Both use the same data-selection and
 LDA settings; the input has only `y`/`n` visibility labels. Neither execution nor
 matching the output filename certifies pixel equality to the submitted image.
 
-Figure S5 runs unchanged with the December manuscript's 25-km, +/-7-second
-selection. It reports 411 DAS groups and 230 five-station groups in panel b.
+The previous Figure S5 execution used the December manuscript's 25-km,
++/-7-second selection and reported 411 DAS groups and 230 five-station groups
+in panel b. Those are recorded execution results, not a new run after the
+station-TM catalog replacement. The notebook now reads the selected
+five-unique-station CSV; its current outputs have not been regenerated here.
 The full-network and five-station input catalogs contain 1,495 and 354 records;
 those are different populations from the local panel-b groups. The notebook
 retains the existing timing corrections, TM artifact exclusions and matching

@@ -1,20 +1,12 @@
-# Notebooks that start from CSV files
-numpy
-pandas
-scipy
-matplotlib
-seaborn
-scikit-learn
-pyproj
-pygmt        # Figure 1b only; needs GMT (conda install -c conda-forge pygmt)
-jupyterlab
-# Scripts that read waveforms
+# Common CSV-based figures and panel assembly.
+-r requirements-figures.txt
+
+# Waveform processing; external waveform/template inputs are required.
 h5py
 obspy
 tqdm
 
-# Assemble the supplementary amplitude panels into a vector PDF
-pymupdf
-
-# Figure S8; external GeoTIFFs are required
+# Maps: PyGMT also needs a system GMT installation.
+pygmt
+# Figure S8 uses external GeoTIFFs.
 rasterio

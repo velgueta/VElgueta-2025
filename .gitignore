@@ -4,3 +4,7 @@ notebooks/broadband_picking_association/elep_pick_banner
 
 .DS_Store
 .ipynb_checkpoints/
+__pycache__/
+*.py[cod]
+.venv/
+venv/
