@@ -29,8 +29,10 @@ small station CC table added to the repository.
   is `/data/data2/veronica-rainier/cc_results`. These are preserved source paths.
 - `get_analysis_files.py` (originally `getanalisisfiles.py`) uses 18 x MAD in its result-screening/plotting functions;
   its MAD definition and rounding are preserved. The supplied manuscript instead
-  describes 22 x MAD, 2-9 Hz filtering and a 30-km template query. These are
-  discrepancies to resolve with the production run, not changes made here.
+  describes 20 x MAD, 2-9 Hz filtering and a 25-km template query. The author
+  reports that the 25-km query gives the same template count. The query radius
+  is separate from the evaluation region; no detection-count change is inferred.
+  The preserved code settings were not edited.
 - The legacy `process_folders_and_plot` concatenates `os.listdir` results without
   sorting and pairs them with a prefix of the saved timestamp array. That method
   does not verify missing correlation-file indices. It is preserved as found;

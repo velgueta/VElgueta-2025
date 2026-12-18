@@ -44,14 +44,14 @@
       "python_ast_unchanged_except_helper_import_diagnostic_and_docstring_whitespace": true
     },
     {
-      "repository_path": "text-file/figS3_lag_times.csv",
+      "repository_path": "text-file/recovered/figS3_lag_times_unverified.csv",
       "source_path": "/data/data4/veronica-scratch-rainier/shift-time/all-quakes-3months-nofilter-034.csv",
       "source_sha256": "6f09fa9e17a16ccf90ebe38b0db268397fce2f2acc4cf286022b84a2e2ccae94",
       "repository_sha256": "6f09fa9e17a16ccf90ebe38b0db268397fce2f2acc4cf286022b84a2e2ccae94",
       "rows": 71,
       "finite_median_lag_rows": 42,
-      "transformation": "Byte-identical copy under the expected plotting filename; no values filtered, estimated, or corrected.",
-      "status": "saved source table; final-figure filter selection remains unresolved"
+      "transformation": "Byte-identical copy stored as an unverified candidate; not installed as the final S3 input.",
+      "status": "saved source candidate; final-figure filter selection unresolved"
     },
     {
       "repository_path": "text-file/fig8_cc_stations.csv",
@@ -77,23 +77,47 @@
       "repository_sha256": "3246e30247feeca972af3865b037632183b8789c4cf621cb28b74a7ba3949e8f",
       "transformation": "Extracted original CC-plot cell, cleared outputs, added English provenance, and redirected only output PNG into repository figures/.",
       "status": "source syntax validated; no large-cache plot rerun"
+    },
+    {
+      "repository_path": "text-file/recovered/lag_times_visual_review_257.csv",
+      "source_path": "/Users/veronicaage/Downloads/all-quakes-3months-nofilter-034_visualcorrected - all-quakes-3months-nofilter-034.csv",
+      "source_location": "author Mac Downloads; found during December manuscript audit",
+      "source_sha256": "c39519c662b08c7f211605967ad71bc9f5c0f1971074aaec67f6ddc2d8b85a23",
+      "repository_sha256": "370a3fae15f970b8acfcdad81e444992f55eb28ccc6da515b8b1c9a8c04199b1",
+      "rows": 257,
+      "bytes": 27065,
+      "transformation": "Copied under an English filename and normalized CRLF line endings to LF; every parsed CSV field and original review flag verified unchanged.",
+      "status": "manual-review candidate; not verified as final S3 input"
+    },
+    {
+      "repository_path": "notebooks/Fig8_station_panel_from_csv.ipynb",
+      "source_path": "notebooks/Fig8_template_matching_from_csv.ipynb",
+      "source_location": "existing repository plotting code",
+      "source_sha256": "e2278502851a2659508de37031a9029ad685fd8d93976de81200b78741a40859",
+      "repository_sha256": "fb99f4d66e5aa1836cca0897d736cd6737d4686b0572d4c688bab152f1ddf203",
+      "transformation": "Copied read_cc and panel functions unchanged; added a station-only CSV entry point with the existing 0.55 threshold and output into figures/.",
+      "status": "station panel only; full Figure 8 DAS input remains missing"
     }
   ],
   "validation": {
     "checks": [
       "All seven source/destination hashes verified; recovered Python ASTs match originals except documented import/diagnostic translation and docstring whitespace; source notebook schema and code syntax valid, outputs cleared.",
       "CSV schema/content checks: 8,160 sorted finite station CC rows, 59 windows >=0.55; 71 lag rows, 42 finite medians. Both CSVs <5 MB.",
-      "FigS3_lag_from_csv.ipynb: all code cells executed successfully in a temporary repository copy; original scientific selections preserved.",
+      "S3 plotting code executed in a temporary copy with the 71-row candidate at the expected input path, before that candidate was separated from final inputs. This is a compatibility check, not reproduction of final Figure S3.",
       "FigS5_ML_TM_catalogs.ipynb: all code cells executed successfully in a temporary repository copy; original scientific selections preserved.",
       "Figure 8 existing read_cc/panel functions executed for station CSV only: 58 threshold windows after excluding maximum/template. Full two-panel figure not run because DAS table is missing.",
-      "Final whitespace cleanup passed an additional AST equality check; git diff --cached --check passed."
+      "Final whitespace cleanup passed an additional AST equality check; git diff --cached --check passed.",
+      "December inventory: all 18 figure code-path entries checked; recovered-source hashes and added notebook schemas checked; unverified S3 candidates are absent from the final-input filename.",
+      "Figure 6 LDA and standalone Figure 8b CSV notebooks executed completely using the pndas environment in a temporary repository copy, producing expected nonempty PNG/PDF outputs. Figure 8 functions match the original notebook AST exactly. No raw-data processing executed.",
+      "Manual-review candidate CSV: normalized CRLF to LF; all parsed fields verified exactly equal to the original, including review flags."
     ],
     "raw_processing_executed": false,
     "full_Figure8_executed": false,
     "Fig5_S6_executed": false,
     "known_missing_inputs": [
       "text-file/fig8_cc_DAS.csv",
-      "text-file/fig5_S6_channel_amplitudes.csv"
+      "text-file/fig5_S6_channel_amplitudes.csv",
+      "text-file/figS3_lag_times.csv"
     ]
   }
 }

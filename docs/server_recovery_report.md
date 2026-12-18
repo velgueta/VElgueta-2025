@@ -25,7 +25,8 @@ was not recovered with verified provenance in this search.
 | Item | Result | Verification/status |
 | --- | --- | --- |
 | Figure 8 station table | `text-file/fig8_cc_stations.csv` | 8,160 rows, 285,612 bytes; exported from 1,463,482 finite saved CC windows for template `20230827T101023` using the existing repository exporter and threshold 0.55. Local and remote CSV hashes agree. |
-| Figure S3 saved input | `text-file/figS3_lag_times.csv` | Byte-identical copy of the 71-row table in the server's `shift-time` folder; 42 rows have a finite median lag. No manual corrections, estimated values, or extra row filters were introduced. Final plot/filter choice remains unresolved below. |
+| Figure S3 saved input | `text-file/recovered/figS3_lag_times_unverified.csv` | Byte-identical copy of the 71-row table in the server's `shift-time` folder; 42 rows have a finite median lag. No manual corrections, estimated values, or extra row filters were introduced. Final plot/filter choice remains unresolved below. |
+| S3 manual-review candidate | `text-file/recovered/lag_times_visual_review_257.csv` | Field-identical 257-row table found in the author's Downloads during the December audit; original review flags retained, final plotting selection unverified. |
 | Station CC plot source | `notebooks/server_sources/Station_template_CC_plot.ipynb` | Original station plotting cell recovered; only output PNG location redirected into the repository. |
 | DAS TM driver and helpers | Four `.py` files in `template-matching/server_sources/` | Same-directory server snapshot; comments removed, one error message translated, and one helper/import renamed to English. Python ASTs otherwise unchanged apart from docstring trailing whitespace. Not executed as a processing job. |
 
@@ -94,9 +95,9 @@ notebook additionally filters to `0 < median_lag <= 12` before plotting. These
 are different selections. A separate file with the same basename in
 `/home/velgueta/notebooks/` has 257 rows and different results, while
 `results_lag_times_PARA_0.35.csv` has 31 rows and a different threshold. The saved
-tables were not combined and no source was silently overwritten. The added table
-makes the existing CSV plotting code runnable but does not certify an exact match
-to the manuscript's final point selection or any manually corrected version.
+tables were not combined and no source was silently overwritten. The 71-row table passed a plotting compatibility check in a temporary copy.
+Both candidates are stored under `recovered/`, and neither is installed as the
+final `figS3_lag_times.csv` input. No final point selection is inferred.
 
 ### Exact plotting versions still not verified
 
@@ -115,15 +116,16 @@ versions without rerunning months of processing.
 
 - The recovered DAS TM driver uses 2-10 Hz, a 35-km template query, five-second
   templates and channels `[0, 2500)`. Its result helpers use 18 x MAD. The supplied
-  manuscript describes 2-9 Hz, a 30-km template query and 22 x MAD. Source settings
-  were preserved.
+  December manuscript describes 2-9 Hz, a 25-km template query and 20 x MAD. The
+  author reports the 25-km query gives the same template count; the radius is not
+  treated as evidence of changed detection results. Source settings were preserved.
 - The branch's existing S5 notebook already selects each bar using that catalog's
   own epicenters within 25 km, with one-to-one matching at +/-7 seconds. Running
   it unchanged gives 411 DAS groups (178 in ComCat, 15 shared local ML, 103 with
   station support, 115 DAS-only) and 230 five-station groups (127 in ComCat,
-  15 shared local ML, 88 station-only). These differ from the earlier manuscript
-  paragraph's 413 and 244 counts. This collection task changed neither the
-  notebook's scientific selection nor the manuscript numbers.
+  15 shared local ML, 88 station-only). These agree with the current December manuscript paragraph
+  (the historical 413/244 paragraph is superseded). This collection task changed
+  neither the notebook's scientific selection nor the manuscript numbers.
 - The S3 and station-CC sources are recovered versions with distinct provenance;
   finding a file is not proof that it generated the submitted final figure.
 
@@ -139,9 +141,25 @@ notebook passed schema/syntax checks, recovered Python sources passed AST
 comparison with only documented non-scientific differences, and all manifest
 hashes and CSV size checks passed. Full details are in the manifest.
 
-Recovered waveform/matching drivers were not imported or run. Full
-Figure 8 remains dependent on its missing DAS table; Figures 5/S6 remain dependent
+Recovered waveform/matching drivers were not imported or run. The Figure 6 notebook and new standalone Figure 8 station-panel notebook also
+executed successfully in a temporary copy. The station notebook uses the
+existing CSV plotting functions unchanged. Full Figure 8 remains dependent on its missing DAS table; Figures 5/S6 remain dependent
 on their missing final amplitude table.
 
 Changes are prepared locally on `figures-csv-docs`. Review the complete file list
 before any push. This task does not authorize a push to `main`.
+
+## December manuscript audit
+
+The current reference archive is the author's `Overleaf_December2026` export,
+not earlier November or April drafts. It contains nine active main figures and
+nine active supplementary figures. See `december_figure_reproduction.md` and
+`december_figure_inventory.csv` for exact asset names and per-figure dependencies.
+Archive/manuscript/image hashes are retained without copying the full manuscript
+or its binary figure assets into the repository.
+
+The follow-up search read code cells from 181 project source files, 464 other
+notebook-directory source files, and five scratch/home source files, without
+executing processing. These bounded scans found no further verified exact sources
+for the outstanding panels. A separate local source/table search found the
+257-row manually reviewed lag candidate described above.

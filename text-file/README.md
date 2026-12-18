@@ -8,9 +8,11 @@ https://dasway.ess.washington.edu/mora/index.html. All times are UTC.
 | File | Rows | Content/status |
 | --- | ---: | --- |
 | `fig8_cc_stations.csv` | 8,160 | Compact saved-CC plot for station template `20230827T101023`; existing exporter retains 30-minute extrema and all CC windows >=0.55. These rows are plotting samples, not distinct earthquakes. |
-| `figS3_lag_times.csv` | 71 | Byte-identical saved lag-results table from the `shift-time` folder; 42 finite median lags. Source/filter ambiguity is documented in `../docs/server_recovery_report.md`. |
+| `recovered/figS3_lag_times_unverified.csv` | 71 | Byte-identical server lag-results candidate; 42 finite median lags. Not the verified final S3 input. |
+| `recovered/lag_times_visual_review_257.csv` | 257 | Field-identical candidate from the author's Downloads, with all visual-review flags retained. Final S3 selection is unresolved. |
 
-Both files are below 5 MB. `fig8_cc_DAS.csv` and
+All three files are below 5 MB. The expected final `figS3_lag_times.csv` is
+not supplied because its source/selection is unresolved. `fig8_cc_DAS.csv` and
 `fig5_S6_channel_amplitudes.csv` remain missing; neither was fabricated from a
 different template, an incomplete amplitude table, or an unverified time mapping.
 See `../docs/server_source_manifest.json` for source and destination hashes.

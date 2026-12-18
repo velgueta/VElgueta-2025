@@ -9,8 +9,9 @@ are preserved. The extraction, source hash and change are recorded in
 `../../docs/server_source_manifest.json`.
 
 This notebook needs the original derived CC cache, not waveform processing. For
-the small-table version, use `../Fig8_template_matching_from_csv.ipynb`; its station
-CSV is included, while its DAS CSV is still missing. The recovered server-source
+the small-table station panel, use `../Fig8_station_panel_from_csv.ipynb`.
+The full two-panel notebook is `../Fig8_template_matching_from_csv.ipynb`; its
+DAS CSV remains missing. The recovered server-source
 notebook was syntax-checked without reading the full cache a second time.
 
 Related infrastructure and surface-event examples were located during the search,
