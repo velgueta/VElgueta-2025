@@ -86,3 +86,25 @@ and writes `station_TM_MAD15_deduplicated_6s.csv` there. Use a separate working
 directory for consolidation, as the compact reproduction utility does.
 The driver/detector were syntax- and source-checked; full downloads and
 correlations were not rerun. Runtime for a full run was not measured here.
+
+## Upstream validation scope
+
+A follow-up used the original loading, filtering and correlation functions with
+one original template (`20230827T101023`) and the saved three-hour test interval
+(27 August 2023, 08:00-11:00 UTC). Across 2,136 interior windows, the six-column
+version matches both the saved short-run cache and the corresponding three-month
+cache segment within 1e-6; the maximum difference is approximately 1.22e-7.
+The five-unique-station version differs by up to approximately 0.03022. Exact
+metrics and scope are in `../../docs/station_tm_upstream_validation.json`.
+
+The saved full-run summary records six active columns for 48 template maxima
+and three for two maxima. The five-entry lists found in IPython history belong
+to waveform inspection/plotting of existing detections, not a recovered
+three-month correlation driver. No alternative five-entry production driver
+was identified in the scoped source/checkpoint/history search.
+
+Reproducing 92 events from saved detection tables verifies consolidation. The
+short upstream comparison additionally checks the correlation source on one
+segment. Neither check is a full regeneration of the 92-event catalog from all
+three months of waveforms. A complete run using copies of the original scripts
+and a separate output directory is prepared but has not been launched.

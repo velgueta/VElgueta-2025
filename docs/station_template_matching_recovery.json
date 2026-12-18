@@ -402,6 +402,24 @@
       "all_parsed_fields_identical": false,
       "byte_identical": false,
       "note": "Any CC text differences are solely pandas float read/write rounding; time, template and source selection identical."
+    },
+    "upstream_waveform_check": {
+      "report": "docs/station_tm_upstream_validation.json",
+      "templates": 1,
+      "hours": 3,
+      "compared_windows": 2136,
+      "six_column_max_cc_difference": 1.217004040876546e-07,
+      "five_unique_max_cc_difference": 0.03021936042912049,
+      "scope": "A short upstream check, not regeneration of the full three-month 92-event catalog."
+    },
+    "historical_summary": {
+      "source_file": "summary_maxcc_20230823T210000_20231123T210000.csv",
+      "template_rows": 50,
+      "n_active_counts": {
+        "6": 48,
+        "3": 2
+      },
+      "note": "Saved counts concern active columns; they do not by themselves identify distinct stations."
     }
   }
 }

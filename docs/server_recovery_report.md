@@ -246,3 +246,14 @@ reproduction utility are in `template-matching/stations_near_fiber/`; source
 hashes, transformations and validation are recorded in
 `station_template_matching_recovery.json`. No original files were modified and
 no waveform downloads or correlations were run.
+
+### Upstream source check after author clarification
+
+The five-entry station lists recovered from IPython history are waveform-review
+cells reading the existing detection catalog; they do not generate the complete
+correlation cache. A bounded upstream test ran original source functions on one
+template and three hours. The six-column configuration matches the corresponding
+saved CC segment across 2,136 interior windows (maximum difference about 1.22e-7);
+the five-unique version differs by up to about 0.03022. The full three-month
+92-event regeneration remains unexecuted. Metrics and limitations are recorded
+in `station_tm_upstream_validation.json`; no source or paper catalog was changed.

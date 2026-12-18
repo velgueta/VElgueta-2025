@@ -1,0 +1,117 @@
+{
+  "scope": "One template, three hours; not a full 92-event reproduction.",
+  "source_hashes": {
+    "main_template_matching_algorithm_seis.py": "3f6ecdcf6c391ea8470cea55f39421584d77d549c212cc8710256ca03daaecb3",
+    "templatematching_seis.py": "e50a41dc3d2cd72ae53d6627eb7071947a01f4b86cd5f185a4f61116894910e5",
+    "getanalisisfiles_seis.py": "9d4273989111c4daea3f250b31e2966980bfafe2aeaf93b22916e9747b7764a7"
+  },
+  "downloads": [
+    {
+      "station": "KAUT",
+      "seconds": 1.3722330457530916,
+      "traces": 1
+    },
+    {
+      "station": "LON",
+      "seconds": 0.620574074331671,
+      "traces": 1
+    },
+    {
+      "station": "MILD",
+      "seconds": 0.3863814538344741,
+      "traces": 1
+    },
+    {
+      "station": "PARA",
+      "seconds": 0.32936150999739766,
+      "traces": 1
+    },
+    {
+      "station": "MILD",
+      "seconds": 0.29581275023519993,
+      "traces": 1
+    },
+    {
+      "station": "RER",
+      "seconds": 0.4404698023572564,
+      "traces": 1
+    }
+  ],
+  "stations": [
+    "CC-KAUT-BHZ",
+    "UW-LON-HHZ",
+    "CC-MILD-BHZ",
+    "CC-PARA-BHZ",
+    "CC-MILD-BHZ",
+    "UW-RER-HHZ"
+  ],
+  "has_data": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+  ],
+  "data_shape": [
+    540000,
+    6
+  ],
+  "template_shape": [
+    250,
+    6
+  ],
+  "six_columns": {
+    "seconds": 0.35517646884545684,
+    "finite_windows": 2160,
+    "active_counts": [
+      6
+    ]
+  },
+  "five_unique": {
+    "seconds": 0.29269855376333,
+    "finite_windows": 2160,
+    "active_counts": [
+      5
+    ]
+  },
+  "saved_three_hour_run": {
+    "six_columns": {
+      "compared_windows": 2136,
+      "max_absolute_difference": 1.217004040876546e-07,
+      "root_mean_square_difference": 2.7410323297947594e-08,
+      "within_1e-6": 2136
+    },
+    "five_unique": {
+      "compared_windows": 2136,
+      "max_absolute_difference": 0.03021936042912049,
+      "root_mean_square_difference": 0.007632390091297633,
+      "within_1e-6": 0
+    }
+  },
+  "saved_three_month_run": {
+    "six_columns": {
+      "compared_windows": 2136,
+      "max_absolute_difference": 1.217004040876546e-07,
+      "root_mean_square_difference": 2.7410323210879115e-08,
+      "within_1e-6": 2136
+    },
+    "five_unique": {
+      "compared_windows": 2136,
+      "max_absolute_difference": 0.03021936042912049,
+      "root_mean_square_difference": 0.00763239009133194,
+      "within_1e-6": 0
+    }
+  },
+  "status": "completed",
+  "elapsed_seconds": 8.237022630870342,
+  "pilot_settings": {
+    "template_id": "20230827T101023",
+    "start_utc": "2023-08-27T08:00:00",
+    "end_utc": "2023-08-27T11:00:00",
+    "comparison_excludes_first_and_last_minute": true,
+    "original_function_code_preserved": true,
+    "full_catalog_reproduced_from_waveforms": false,
+    "validation_script_sha256": "9a446779ff4445d71dede2b9932b54d332945fd4b32675a0d489972eb05b0cb5"
+  }
+}
