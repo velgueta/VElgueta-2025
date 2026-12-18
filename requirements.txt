@@ -12,3 +12,9 @@ jupyterlab
 h5py
 obspy
 tqdm
+
+# Assemble the supplementary amplitude panels into a vector PDF
+pymupdf
+
+# Figure S8; external GeoTIFFs are required
+rasterio

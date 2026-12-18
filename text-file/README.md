@@ -11,10 +11,10 @@ https://dasway.ess.washington.edu/mora/index.html. All times are UTC.
 | `recovered/figS3_lag_times_unverified.csv` | 71 | Byte-identical server lag-results candidate; 42 finite median lags. Not the verified final S3 input. |
 | `recovered/lag_times_visual_review_257.csv` | 257 | Field-identical candidate from the author's Downloads, with all visual-review flags retained. Final S3 selection is unresolved. |
 
-All three files are below 5 MB. The expected final `figS3_lag_times.csv` is
+All recovered CSVs are below 5 MB. The expected final `figS3_lag_times.csv` is
 not supplied because its source/selection is unresolved. `fig8_cc_DAS.csv` and
-`fig5_S6_channel_amplitudes.csv` remain missing; neither was fabricated from a
-different template, an incomplete amplitude table, or an unverified time mapping.
+`fig5_S6_channel_amplitudes.csv` was subsequently recovered from the original
+200-Hz input (see below); the DAS CC table has also been recovered with its mapping fully validated.
 See `../docs/server_source_manifest.json` for source and destination hashes.
 
 ## Cable, stations and seismicity
@@ -59,3 +59,21 @@ Made with `ML/verify_station_events.py`.
 | `DAS_events_waveform_check.csv` | DAS events; `verdict` is `real` when stations show coherent arrivals |
 | `station_events_waveform_check.csv` | Events found by the stations and not in ComCat or DAS |
 | `noise_windows_null_test.csv` | Same test on 150 noise windows |
+
+## Amplitude and phase-pick inputs recovered from the current server mount
+
+- `fig5_S6_channel_amplitudes.csv`: 3,191 rows, 276,287 bytes; regenerated from
+  the original 27 August 2023 10:10 UTC 200-Hz minute and source picks. Finite
+  P/S/noise counts are 3,005/3,013/3,005. This uses the original calculation,
+  including its 1.5-second window and 10-second noise offset.
+- `phase_picks/ELEP_2023-08-27_10-10.csv`, `ELEP_2023-08-27_10-11.csv`,
+  `ELEP_2023-08-27_10-33.csv`, `ELEP_2023-08-27_10-57.csv`: exact small input
+  copies from the server, used by the recovered Figure 7 notebook.
+
+The original data remain on the server. Only these small CSVs are distributed.
+`../scripts/export_channel_amplitudes.py` reproduces the amplitude export from
+external inputs; `../docs/channel_amplitudes_recovery.json` records provenance.
+
+`fig8_cc_DAS.csv` contains 8,536 plotting samples (303,009 bytes). Its block
+ordering and all original timestamps were verified; see
+`../docs/das_cc_recovery.json`. Both Figure 8 inputs are present.

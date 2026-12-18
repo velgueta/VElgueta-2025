@@ -1,0 +1,82 @@
+{
+  "cable_source": "/Users/veronicaage/Downloads/mora-das.csv",
+  "cable_repository_path": "text-file/Paradise2NisquallyEntrace_Channels_interp_direction.csv",
+  "cable_sha256": "f09d1b27aa41af029c55c7d6d7384e6a2d8f11640e5a95b48d5a72613067439d",
+  "cable_bytes": 375906,
+  "tiles_directory": "/Users/veronicaage/Downloads/datasetsA/rainier_2007/dtm",
+  "tiles": [
+    {
+      "filename": "rainier_2007_dtm_0.tif",
+      "bytes": 1923047
+    },
+    {
+      "filename": "rainier_2007_dtm_1.tif",
+      "bytes": 173271164
+    },
+    {
+      "filename": "rainier_2007_dtm_10.tif",
+      "bytes": 7038946
+    },
+    {
+      "filename": "rainier_2007_dtm_11.tif",
+      "bytes": 726115826
+    },
+    {
+      "filename": "rainier_2007_dtm_12.tif",
+      "bytes": 769041368
+    },
+    {
+      "filename": "rainier_2007_dtm_13.tif",
+      "bytes": 779720359
+    },
+    {
+      "filename": "rainier_2007_dtm_14.tif",
+      "bytes": 274974621
+    },
+    {
+      "filename": "rainier_2007_dtm_18.tif",
+      "bytes": 5904565
+    },
+    {
+      "filename": "rainier_2007_dtm_19.tif",
+      "bytes": 10907771
+    },
+    {
+      "filename": "rainier_2007_dtm_2.tif",
+      "bytes": 105185464
+    },
+    {
+      "filename": "rainier_2007_dtm_3.tif",
+      "bytes": 130872389
+    },
+    {
+      "filename": "rainier_2007_dtm_4.tif",
+      "bytes": 53387343
+    },
+    {
+      "filename": "rainier_2007_dtm_5.tif",
+      "bytes": 190225857
+    },
+    {
+      "filename": "rainier_2007_dtm_6.tif",
+      "bytes": 806249776
+    },
+    {
+      "filename": "rainier_2007_dtm_7.tif",
+      "bytes": 786353505
+    },
+    {
+      "filename": "rainier_2007_dtm_8.tif",
+      "bytes": 793987002
+    },
+    {
+      "filename": "rainier_2007_dtm_9.tif",
+      "bytes": 287857438
+    }
+  ],
+  "raw_tiles_copied": false,
+  "plot_executed": false,
+  "scientific_parameters_changed": false,
+  "code_changes": "Input/output paths made configurable; removed stray standalone r before rowcol. Computation and numerical settings preserved.",
+  "cable_identical_to_existing_table": true
+}

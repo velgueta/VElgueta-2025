@@ -48,24 +48,24 @@ already reproducible.
 | 1b Seismicity | `notebooks/Map_seisRainier.ipynb` | From CSV (downloads topography) |
 | 2a, 2b Traffic, snowplow | | Needs waveforms, code not included |
 | 2c Bridge resonance | `bridge/resonances-computing.py`, `bridge/Bridge_plot.ipynb` | Needs waveforms |
-| 3 Earthquake types | `notebooks/plot-regionalandlocal-quakes-paper.ipynb` | Needs waveforms |
+| 3 Earthquake types | `notebooks/Fig3_earthquake_waveforms.ipynb` | Recovered origin-time/strain code; external waveforms |
 | 4 Surface event | | Needs waveforms, code not included |
-| 5 Parameters along the cable | `notebooks/Fig5_S6_amplitudes_from_csv.ipynb` | Needs table `fig5_S6_channel_amplitudes.csv` |
+| 5 Parameters along the cable | `notebooks/Fig5_S6_amplitudes_from_csv.ipynb` | From recovered CSV; original noise setting documented |
 | 6 Detectability | `notebooks/LDA-plots.ipynb` | From CSV |
-| 7 ELEP picks | `notebooks/Phasepicking-plots.ipynb` | Needs waveforms |
-| 8 Template matching | `notebooks/Fig8_template_matching_from_csv.ipynb` | Station CSV and standalone station-panel notebook added; still needs the DAS CSV and verified timestamp mapping |
+| 7 ELEP picks | `notebooks/Fig7_ELEP_phase_picks.ipynb` | Recovered origin-time code and picks; external waveforms; one-second caption difference preserved |
+| 8 Template matching | `notebooks/Fig8_template_matching_from_csv.ipynb` | From both recovered CSVs; full two-panel notebook executed |
 | 9 Noise correlations | `cc/` | Needs waveforms, plotting code not included |
 | S1 Time calibration | `notebooks/CC-DASchannels-seismometers.ipynb` | Needs waveforms |
 | S2 Cable burial | | Diagram |
 | S3 Lag over time | `notebooks/FigS3_lag_from_csv.ipynb` | Two saved candidates kept under `text-file/recovered/`; final table/filter selection unresolved |
 | S4 New event | `template-matching/plot_new_event_S4.py` | Needs waveforms |
 | S5 DAS and stations, three months | `notebooks/FigS5_ML_TM_catalogs.ipynb` | From CSV |
-| S6 RMS amplitudes | `notebooks/Fig5_S6_amplitudes_from_csv.ipynb` | Needs table `fig5_S6_channel_amplitudes.csv` |
+| S6 RMS amplitudes | `notebooks/Fig5_S6_amplitudes_from_csv.ipynb`, `scripts/compose_figure_s6.py` | From recovered CSV; complete panel assembly included |
 | S7 Geological map | | Map from Fiske et al. (1964) |
 | S8 Lidar | `notebooks/LIdar-map.ipynb` | Needs lidar file |
 | S9 Surface event spectrogram | | Needs waveforms, code not included |
 
-`fig5_S6_channel_amplitudes.csv` is written by `notebooks/plotroad_plusamplitudes_revision_review.ipynb`, which reads the waveforms. The station `fig8_cc_stations.csv` table was exported with `template-matching/export_cc_timeseries.py`. That exporter requires self-describing CC dictionaries; the recovered legacy DAS arrays require a separately verified timestamp mapping.
+`fig5_S6_channel_amplitudes.csv` is written by `notebooks/plotroad_plusamplitudes_revision_review.ipynb`, which reads the waveforms. The station table was exported with `template-matching/export_cc_timeseries.py`; the DAS table was exported with `template-matching/export_legacy_das_cc.py` after verifying every original timestamp and the original incomplete-window rule. Both inputs are now included.
 
 The 17 December collection added the station CC table, saved lag candidates,
 and the server TM driver/helper snapshot. See
@@ -81,3 +81,10 @@ Waveforms: https://dasway.ess.washington.edu/mora/index.html
 ## Citation
 
 Please cite the paper above and this repository: https://doi.org/10.5281/zenodo.15724911
+
+The current 200-Hz archive mount is `/1-fnp/petasaur/jbod1/rainier`
+(the historical `p-jbod1` path is obsolete). Set `RAINIER_RAW_ROOT` when using
+another archive mount. The amplitude table was regenerated from one original
+minute, using the preserved 1.5-second windows and 10-second noise offset. See
+`docs/channel_amplitudes_recovery.json`; the December text describes a different
+5-second noise offset, which was not substituted.

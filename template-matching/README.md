@@ -44,3 +44,13 @@ file is the production version used for the revised manuscript.
 5. Run a small waveform example with the required data before a full rerun.
 
 No raw-data processing or network waveform downloads were run for this update.
+
+## Recovered Figure 8 DAS table
+
+`export_legacy_das_cc.py` reconstructs the driver's chronological minute-file
+ordering and verifies every raw timestamp against the saved joined timestamp
+vector. It uses the original 250-sample non-overlapping-window rule, including
+discarding incomplete tails. It exports 30-minute extrema plus every CC sample
+at or above 0.07 without recomputing correlations. The recovered table is
+`../text-file/fig8_cc_DAS.csv`; details are in `../docs/das_cc_recovery.json`.
+Both Figure 8 panels have now executed successfully from CSVs.

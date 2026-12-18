@@ -3,6 +3,26 @@
 Date: 17 December 2026. Branch: `figures-csv-docs`.
 Starting commit: `a0e554cb60c087862258508b20e1e80be9c178b3`.
 
+## Current status after checking the current archive mount
+
+The old `p-jbod1` path was obsolete; the actual 200-Hz input is accessible at
+`/1-fnp/petasaur/jbod1/rainier/2023/08/27/decimator_2023-08-27_10.10.00_UTC.h5`.
+The following earlier blockers are now resolved:
+
+- Figures 5/S6: the 3,191-row RMS table has been regenerated with unchanged
+  source calculations; its notebook and the assembled S6 PDF were tested.
+- Figure 8: both CSVs are present and the full notebook executes. Every one of
+  387,097,413 timestamps was checked against the saved joined vector.
+- Figures 3/7: origin-time/strain plotting variants and four original pick CSVs
+  recovered; both notebooks executed successfully against external server inputs.
+- S8: 17 GeoTIFFs located on the Mac; its configured original cable CSV is
+  byte-identical to the repository table. Paths made configurable and a stray
+  standalone `r` removed. Scientific settings preserved; computation not rerun.
+
+No raw waveform, NumPy waveform array or GeoTIFF was copied into the repository.
+The source 10-second noise offset and Figure 7 reference/caption difference
+remain explicit; numerical parameters were not changed to match manuscript text.
+
 ## Scope and safeguards
 
 The server was accessed as `velgueta` on `sermeq.ess.washington.edu`. Source
@@ -38,49 +58,35 @@ inspection was limited to 90 seconds. No job longer than 30 minutes was launched
 
 ## Missing or unresolved
 
-### Figures 5/S6: final channel-amplitude table
+### Figures 5/S6: recovered channel-amplitude table
 
-`fig5_S6_channel_amplitudes.csv` was not found. The server has
-`project_Mt-Rainier_DAS/Notebooks/combined_data_with_amplitude.csv`, but this is an
-older 3,190-row table: all `AmplitudeN`, `AmplitudeN_corr`, and `Noise` values are
-missing. It is not equivalent to the expected `rms_P`, `rms_S`, `rms_N`, `R_km`
-table and was not substituted.
+`text-file/fig5_S6_channel_amplitudes.csv` is now present: 3,191 rows, 276,287
+bytes. It was calculated from the located original 200-Hz minute and original
+pick CSV using the preserved notebook cells. Finite P/S/noise counts are
+3,005/3,013/3,005. See `channel_amplitudes_recovery.json` and
+`scripts/export_channel_amplitudes.py`. The older missing-noise CSV/windows were
+not used. The source uses raw phase arrays, a 1.5-second window, and a 10-second
+noise offset; these settings are preserved despite the text's 5-second offset.
 
-The preserved phase-pick-based amplitude notebook and its pick CSV were located.
-Its configured raw input
-`/1-fnp/petasaur/p-jbod1/rainier/2023/08/27/decimator_2023-08-27_10.10.00_UTC.h5`
-was absent at that path and at four known drive1 aliases checked. This does not
-establish that no copy exists elsewhere. A 50-Hz input from a different workflow
-was not substituted for that input. No RMS values were invented from the figures
-or from a different window-selection method.
+### Figure 8: recovered DAS table and verified mapping
 
-The preserved notebook also has comments describing 1-second windows and a
-5-second noise offset, while its executable settings are `win = 1.5` and
-`noise_off = 10`. These settings were not changed. Its displayed 1-9 Hz filtered
-array and the `raw` array used for window extraction are distinct variables;
-filtering must not be inferred merely from the display cell.
+`text-file/fig8_cc_DAS.csv` is now present: 8,536 rows, 303,009 bytes. The current
+file list has 129,049 minute files and 125,811 saved CC blocks. All 387,097,413
+raw timestamp entries were checked for equality with the original joined vector.
+The original 250-sample window algorithm consumes 3,000 samples per successful
+block. Twenty unused final samples in 18 slightly longer blocks explain the
+initial length mismatch; those samples have no computed CC value and are not
+assigned one. Missing CC blocks remain gaps. No times or CC values were invented.
 
-### Figure 8: DAS table
+The export took about 245 seconds, used a 25-minute hard limit, and did not read
+waveform samples or recompute correlations. It retains the source's 0.07 plotting
+threshold and existing 30-minute extrema reduction. The full Figure 8 notebook
+executes with 94 DAS and 58 station threshold samples after excluding each
+template maximum. These are single-template CC samples, not earthquake counts.
 
-`fig8_cc_DAS.csv` was not found as a saved table. Legacy DAS correlations for the
-27 August 2023 10:10 template were located under both data4 and data2. The current
-data2 cache is:
-
-```
-/data/data2/veronica-rainier/cc_results/CC_5sec-tem_2023-08-23_21.00-2023-11-23_21.00/2023-08-27_10-10-23.740000
-```
-
-It contains 125,811 `corrs_<index>_.npy` arrays, with indices ranging from 0 to
-129,048 and gaps. A separate timestamp file has 387,097,413 entries. A bounded
-scan inspected 48,582 arrays, each with 3,000 values, before stopping at 90
-seconds. A complete exact mapping between cache blocks and original timestamp
-segments was not verified. The legacy helper also concatenates unsorted directory
-entries and truncates its timestamp vector. Assigning times using array position,
-continuous-minute assumptions, or the station exporter's dictionary schema would
-therefore be unjustified. No DAS CSV was generated by guessing that mapping.
-
-A self-describing saved dictionary cache was also seen for a different template
-(`20230825T060139`). It was not substituted for the intended 10:10 template.
+The new exporter avoids the legacy helper's unsorted concatenation/prefix
+assumption; that original helper remains preserved as recovered. Exact input and
+output hashes and unused-tail counts are in `das_cc_recovery.json`.
 
 ### Figure S3: saved-source and filter discrepancy
 
@@ -143,8 +149,7 @@ hashes and CSV size checks passed. Full details are in the manifest.
 
 Recovered waveform/matching drivers were not imported or run. The Figure 6 notebook and new standalone Figure 8 station-panel notebook also
 executed successfully in a temporary copy. The station notebook uses the
-existing CSV plotting functions unchanged. Full Figure 8 remains dependent on its missing DAS table; Figures 5/S6 remain dependent
-on their missing final amplitude table.
+existing CSV plotting functions unchanged. Those dependencies have now been recovered and tested, as described above.
 
 Changes are prepared locally on `figures-csv-docs`. Review the complete file list
 before any push. This task does not authorize a push to `main`.
@@ -183,5 +188,12 @@ the final 1.5-second phase-pick extraction. `noisetest.npy` has shape
 (12000, 4494) and **zero finite samples**. Consequently it cannot recover the
 missing noise RMS values. `variables_plot.npz` contains older geometry/SNR arrays,
 not the required P/S/noise RMS table. These caches were not substituted for the
-final table. The configured 200-Hz input for 27 August 2023 at 10:10 UTC remains
-unlocated at the original path and aliases checked.
+final table. That initial search used obsolete mount names. The current `jbod1` mount has
+since been verified and used successfully, as described above.
+
+The expanded search also checked backups, notebook checkpoints and scoped
+read-only IPython history entries for the pending figure names. No verified
+final traffic/snowplow, surface-event/spectrogram or noise/weather composite
+source was found in those checks. A preliminary match on `1465` in a surface
+notebook was a filename substring, not proof of the S9 channel selection; it
+was not published as the final S9 code.

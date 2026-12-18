@@ -1,0 +1,36 @@
+{
+  "raw_path": "/1-fnp/petasaur/jbod1/rainier/2023/08/27/decimator_2023-08-27_10.10.00_UTC.h5",
+  "raw_bytes": 215974344,
+  "raw_shape": [
+    12000,
+    4494
+  ],
+  "sampling_rate_hz": 200.0,
+  "first_sample_time_us": 1693131000003660,
+  "last_sample_time_us": 1693131059998660,
+  "source_notebook": "notebooks/plotroad_plusamplitudes_revision_review.ipynb",
+  "source_cells_zero_based": [
+    13,
+    14,
+    15,
+    17,
+    20
+  ],
+  "core_source_sha256": "3b8e3a60650b9df63fef9375b29138e05ac9c84dbe6438149b3ab0e8f6597bb5",
+  "picks_path": "/home/velgueta/notebooks/RainierDas/Notebooks/Phase-picking/pickerbyhour_2023-08-27_10/file_2023-08-27_10-10.csv",
+  "picks_sha256": "dbc1b79a6162adebed0e49a6fa659d703c24ad5e506eb572771fad8edd87d512",
+  "cable_path": "/home/velgueta/notebooks/project_Mt-Rainier_DAS/Notebooks/Paradise2NisquallyEntrace_Channels_interp_direction.csv",
+  "cable_sha256": "f09d1b27aa41af029c55c7d6d7384e6a2d8f11640e5a95b48d5a72613067439d",
+  "window_seconds": 1.5,
+  "noise_offset_seconds": 10,
+  "extraction_array": "raw phase, not the display-filtered array",
+  "rows": 3191,
+  "finite_counts": {
+    "rms_P": 3005,
+    "rms_S": 3013,
+    "rms_N": 3005,
+    "R_km": 3191
+  },
+  "output_bytes": 276287,
+  "output_sha256": "6dc72a65cf42501020737fe4b20433ce7bf8c72aa2311fe80ca1df2cb24eb99f"
+}
