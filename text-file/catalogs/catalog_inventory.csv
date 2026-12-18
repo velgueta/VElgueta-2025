@@ -1,0 +1,8 @@
+file,records,method,association,selection,time_column,time_basis,sha256,notes
+ComCat_regional_942.csv,942,ComCat,reference,regional_earthquakes,time_utc,origin,056e177eb31dabb9765c687070e663414c96bcbca0c39939f705766e73a27f3e,"Regional reference: 45-48 N, 123-120 W."
+PhaseNet_DAS_PyOcto_candidates_778.csv,778,PhaseNet-DAS,PyOcto,automatic_candidates,time,origin,5407199a874cd8c6b928ba5ac590daf0de8ebf64f783947c9fa09ab45528bb03,Candidates before visual review.
+PhaseNet_DAS_PyOcto_reviewed_514.csv,514,PhaseNet-DAS,PyOcto,reviewed_linked_records,time,origin,b7f101e5f10aa8e26142eccf9243529520f8ec1c41cf5b86619da049c471a1db,Reviewed historical-to-updated records; retain uncertainty flags.
+PyOcto_all_stations_1495.csv,1495,ELEP stations,PyOcto,automatic_associations,time,origin,7f5080bde698d1e5006c8d6e917b0bb542dc662876c94dc25b8e63b96814c3b6,Full-network catalog; not equivalent to a fully visually reviewed catalog.
+PyOcto_five_stations_354.csv,354,ELEP stations,PyOcto,automatic_associations,time,origin,f858e9cd4548cad65a16b062b6735b4adad991dc40888cec57be3207bdfa2cad,"KAUT, LON, MILD, PARA, RER."
+TM_DAS_85.csv,85,DAS template matching,not_applicable,threshold_selected_detections,UTC,detection,53fa091c4f30ff1b689d0110957308bc886f1029d8c393aff910f8d09066c058,CC > 0.07; source includes artifacts excluded by the Figure S5 notebook.
+TM_stations_92.csv,92,Station template matching,not_applicable,five_unique_station_automatic_detections,event_time_utc,detection,3ffd586c00e6bb613d89e21588ae0103fe3d53871823464c3979b7ae1cf7158d,"KAUT, LON, MILD, PARA, RER once each; median + 15 MAD; no manual additions."

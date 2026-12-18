@@ -1,0 +1,10 @@
+# Common dependencies for the CSV-based figure entry points.
+numpy
+pandas
+scipy
+matplotlib
+seaborn
+scikit-learn
+pyproj
+jupyterlab
+pymupdf

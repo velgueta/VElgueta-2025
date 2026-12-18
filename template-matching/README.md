@@ -1,5 +1,21 @@
 # Template-matching versions under review
 
+## Station workflow near the DAS fiber
+
+Use [`stations_near_fiber/`](stations_near_fiber/README.md) for the recovered
+three-month station driver, its matching helpers, the actual MAD15 detector and
+6-second consolidation. The completed five-unique-station server CSV is
+byte-identical to the current `TM_stations_92.csv`. A compact 2,111-hit table permits reproduction of its
+92 selected events without downloading waveforms or recomputing correlations.
+
+The active list has five distinct stations: KAUT, LON, MILD, PARA and RER.
+Each station appears once. The completed three-month rerun removed the repeated
+MILD entry and preserved every other scientific setting, including median +
+15 MAD detection and 6-second consolidation. The seven confirmed original-only
+events are not appended. Source spelling is MILD, not MILK. Earlier versions
+remain in Git history. The older mixed-station notebook below is retained for historical
+context and is not the designated near-fiber correlation driver.
+
 ## Server source recovered on 17 December 2026
 
 `server_sources/` contains the same-directory server driver/helper snapshot,
@@ -37,13 +53,15 @@ file is the production version used for the revised manuscript.
 
 1. Confirm the actual DAS production driver and helper versions from the server.
 2. Reconcile the 2-10 Hz filter and 35-km template query with the manuscript.
-3. Obtain the five-station TM production configuration; do not infer it from
-   example station lists or rewrite historical lists without evidence.
+3. The near-fiber station workflow has now completed the five-unique-station
+   rerun; use `docs/station_tm_five_unique_run.json` for its current provenance.
 4. Trace the final 85 DAS and 92 station detections to their saved source CSVs and
    the subsequent regional-screening/manual-review tables.
 5. Run a small waveform example with the required data before a full rerun.
 
-No raw-data processing or network waveform downloads were run for this update.
+The original source collection did not run raw-data processing. A subsequent,
+separately authorized station rerun completed with five unique stations; its
+results now supply the canonical station CSV and saved-hit table.
 
 ## Recovered Figure 8 DAS table
 

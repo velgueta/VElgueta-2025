@@ -1,7 +1,21 @@
 # Data tables
 
-Small tables used to draw the figures. No waveforms are stored here; they are at
-https://dasway.ess.washington.edu/mora/index.html. All times are UTC.
+Small tables used to draw the figures. Times are UTC; the time basis depends on
+the catalog. Raw waveforms are available separately in the
+[Rainier DAS archive](https://dasway.ess.washington.edu/mora/index.html).
+
+## Find a dataset
+
+| Data | Location |
+| --- | --- |
+| Event catalogs and current selections | [Catalog guide](catalogs/README.md) |
+| Final five-station TM result | [92-detection CSV](catalogs/TM_stations_92.csv) |
+| Catalog row counts, time columns and hashes | [Catalog inventory](catalogs/catalog_inventory.csv) |
+| Saved station-TM hits | [2,111-hit table](template_matching/station_TM_MAD15_hits.csv) |
+| Waveform verification results | [Verification tables](verification/) |
+| Saved phase picks for waveform examples | [Phase-pick inputs](phase_picks/) |
+| Candidate inputs with unresolved final selections | [Recovered tables](recovered/) |
+| Exact figure/input requirements | [Figure checklist](../docs/figure_reproducibility_checklist.md) |
 
 ## Saved figure tables recovered from the server
 
@@ -12,9 +26,11 @@ https://dasway.ess.washington.edu/mora/index.html. All times are UTC.
 | `recovered/lag_times_visual_review_257.csv` | 257 | Field-identical candidate from the author's Downloads, with all visual-review flags retained. Final S3 selection is unresolved. |
 
 All recovered CSVs are below 5 MB. The expected final `figS3_lag_times.csv` is
-not supplied because its source/selection is unresolved. `fig8_cc_DAS.csv` and
-`fig5_S6_channel_amplitudes.csv` was subsequently recovered from the original
-200-Hz input (see below); the DAS CC table has also been recovered with its mapping fully validated.
+not supplied because its source/selection is unresolved. The DAS CC table and
+the amplitude table were subsequently recovered; the original 200-Hz input
+was used for the amplitude calculation (see below). The station CC display
+table still represents the earlier repeated-MILD cache, not the selected
+five-unique-station run.
 See `../docs/server_source_manifest.json` for source and destination hashes.
 
 ## Cable, stations and seismicity
@@ -41,14 +57,17 @@ See `../docs/server_source_manifest.json` for source and destination hashes.
 | `PyOcto_five_stations_354.csv` | 354 | ELEP picks at CC.KAUT, UW.LON, CC.MILD, CC.PARA and UW.RER |
 | `PyOcto_all_stations_1495.csv` | 1495 | ELEP picks at all stations |
 | `TM_DAS_85.csv` | 85 | DAS template matching, CC > 0.07. Includes 19 artifacts on 16-17 November; 66 remain without them |
-| `TM_stations_92.csv` | 92 | Station template matching |
+| `TM_stations_92.csv` | 92 | Current automatic station TM: KAUT, LON, MILD, PARA and RER once each; median + 15 MAD |
 | `ComCat_regional_942.csv` | 942 | ComCat earthquakes, 45-48 N and 123-120 W. 216 are within 25 km |
 
 Times are as produced. DAS times from 9 November 2023 onward are 16.1 s early; the
 notebook applies the correction. Distances use 46.879967 N, 121.726906 W.
 
-Source: `phasepickerresults/` in https://github.com/velgueta/Mt-Rainier_DAS (commit 18c952a).
-Only the catalogs used in the paper were copied; the GaMMA associations were not.
+The original DAS, station-ML and reference collection came from
+`phasepickerresults/` in [Mt-Rainier_DAS](https://github.com/velgueta/Mt-Rainier_DAS)
+(commit `18c952a`). The station-TM CSV has since been replaced with the
+completed five-unique-station run documented below. Only catalogs used in this
+workflow are included here; GaMMA associations are not in this collection.
 
 ## `verification/`: check on station waveforms (Figure S5b)
 
@@ -85,3 +104,18 @@ ordering and all original timestamps were verified; see
 copies used in the author's Map_seisRainier notebook. They can overlap the main
 487-row catalog. Their plotting rows are not counts of additional earthquakes.
 Input hashes and station/date accounting are in `../docs/figure1_map_inputs.json`.
+
+## Station template-matching saved hits
+
+`template_matching/station_TM_MAD15_hits.csv` combines 2,111 saved hits from
+50 per-template MAD15 CSVs from the completed five-unique-station run,
+preserving time/CC text and retaining `template_id` and `source_csv`.
+Individual source hashes and the current configuration are in
+`../docs/station_tm_five_unique_run.json`. The recovered 6-second merger selects
+the same 92 detections as `catalogs/TM_stations_92.csv`; pandas versions may
+introduce tiny CC serialization differences. The canonical catalog itself is
+byte-identical to the new server CSV. It does not include manual additions
+from the earlier weighting. The old catalog and 2,154-hit table remain in Git
+history at commit `7857d41`.
+Use `../template-matching/stations_near_fiber/reproduce_catalog.py` to regenerate
+the selection without waveform access or correlation processing.

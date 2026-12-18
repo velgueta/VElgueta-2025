@@ -4,6 +4,12 @@ Scope: the nine main and nine supplementary figures in the December Overleaf
 export. This checklist uses the existing collection only; no additional file
 search was performed for this update.
 
+**Current catalog update:** the station-TM CSV now contains the selected
+five-unique-station result. The earlier successful S5 execution predates this
+replacement; its outputs have not been regenerated. The Figure 8 station CC
+display table still comes from the earlier repeated-MILD cache. See the
+[catalog guide](../text-file/catalogs/README.md) and [current run record](station_tm_five_unique_run.json).
+
 **Tested** means the listed code has executed with the stated inputs. It does
 not certify pixel-identical artwork or resolve the source/caption differences
 listed below. **Pending validation** means code exists, but its final execution
@@ -40,7 +46,7 @@ retained historical notebooks and separate table-generation helpers.
 | S2 | Cable-burial construction drawing | Not applicable: external illustration. | `Figures_supp/trench_mora.pdf` exists in the Overleaf export. | **External artwork.** Document the source/citation and how the source asset will be supplied or referenced from GitHub. |
 | S3 | Lag through time | `notebooks/FigS3_lag_from_csv.ipynb` | Candidate tables are in `text-file/recovered/`; the verified final `text-file/figS3_lag_times.csv` is not supplied. | **Incomplete.** Identify the final lag table and actual selection/review rule matching the paper. |
 | S4 | Additional earthquake example | `template-matching/plot_new_event_S4.py` | Uses external DAS and station waveforms. Final input configuration/execution has not been validated. | **Code present; pending validation.** Confirm/configure the example inputs and run the script. |
-| S5 | Three-month ML/TM/network comparison | `notebooks/FigS5_ML_TM_catalogs.ipynb` | Required catalogs in `text-file/catalogs/` and checks in `text-file/verification/` are present. | **Tested from CSV.** |
+| S5 | Three-month ML/TM/network comparison | `notebooks/FigS5_ML_TM_catalogs.ipynb` | Required catalogs in `text-file/catalogs/` and checks in `text-file/verification/` are present. | **Previously tested from CSV; regeneration with the updated station-TM catalog pending.** |
 | S6 | RMS amplitudes, slope and lithology | `notebooks/Fig5_S6_amplitudes_from_csv.ipynb`; `scripts/compose_figure_s6.py` | Same amplitude, cable and slope tables as Figure 5. | **Tested from CSV**, including single-PDF panel assembly. Resolve the same noise-offset difference as Figure 5. |
 | S7 | Geological map | Not applicable: cited external map. | `Figures_supp/geology_map.pdf` exists in the Overleaf export; source is Fiske et al. (1964). | **External artwork.** Document the source/citation and source-asset access for GitHub. |
 | S8 | Lidar and cable map | `notebooks/LIdar-map.ipynb` | All 17 external GeoTIFFs located on the Mac; the cable CSV is present and input inventory recorded. | **Code and inputs available; pending validation.** Native-resolution processing has not been rerun. |

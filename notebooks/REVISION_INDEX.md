@@ -1,5 +1,9 @@
 # Notebook revision index
 
+For a concise current entry-point list, use the [figure notebook index](README.md).
+The selected station-TM workflow and CSV are documented in the
+[five-station guide](../template-matching/stations_near_fiber/README.md).
+
 This is an index of retained working copies, not the current paper's execution
 list. Use the [figure checklist](../docs/figure_reproducibility_checklist.md) and
 [code/version guide](../docs/current_figure_code.md) for the designated plotting
