@@ -56,7 +56,7 @@ results. A 100-file sample took approximately 0.038 seconds before export; the
 export command had a 25-minute hard limit and completed. A separate DAS alignment
 inspection was limited to 90 seconds. No job longer than 30 minutes was launched.
 
-## Missing or unresolved
+## Recovery status and unresolved versions
 
 ### Figures 5/S6: recovered channel-amplitude table
 
@@ -197,3 +197,17 @@ final traffic/snowplow, surface-event/spectrogram or noise/weather composite
 source was found in those checks. A preliminary match on `1465` in a surface
 notebook was a filename substring, not proof of the S9 channel selection; it
 was not published as the final S9 code.
+
+A final targeted server check followed the exact relative CSV name recorded in
+IPython history: `all-quakes-3months-nofilter-034_visualcorrected.csv`. Five
+additional lag-result files in `RainierDas/Notebooks/` were inspected. One uses
+`average_lag_time` rather than `median_lag`; the two statistics were not renamed
+or substituted. Rendered candidate point patterns do not establish a match to
+the December S3 image. No candidate has been silently installed as the final
+S3 input, and no filter/value has been chosen to force a match.
+
+Other source/caption details retained for author review: the recovered TM source
+interval ends on 23 November at 21:00 UTC, while the Figure 8 caption says
+22 November. The amplitude calculation uses source coordinates 46.7722,
+-121.9588 and depth 9.5 km; the Figure 3 local-event caption gives different
+epicentral coordinates. These original settings were not changed.
