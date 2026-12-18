@@ -12,7 +12,7 @@ Code, data tables and figures for the paper:
 text-file/          CSV and txt tables used by the figures (see text-file/README.md)
   catalogs/         three-month DAS, station, template-matching and ComCat catalogs
   verification/     check of the events on station waveforms
-notebooks/          one notebook per figure, and broadband picking and association
+notebooks/          plotting notebooks and panel sources, plus picking and association
 ML/                 phase picking and event verification
 template-matching/  template creation and matching
 cc/                 cross-correlation and autocorrelation
@@ -31,7 +31,8 @@ Open a notebook from the table and choose **Run All**. Figures are written to `f
 
 ## Figures
 
-The figure list is anchored to the December Overleaf export. Start with
+The figure list is anchored to the December Overleaf export. Start with the
+[18-figure code/input checklist](docs/figure_reproducibility_checklist.md), then
 [`docs/december_figure_reproduction.md`](docs/december_figure_reproduction.md)
 for all 18 active figures, exact referenced asset names, runnable notebooks and
 remaining dependencies. The complete inventory and reference hashes are included.
@@ -62,7 +63,7 @@ already reproducible.
 | S5 DAS and stations, three months | `notebooks/FigS5_ML_TM_catalogs.ipynb` | From CSV |
 | S6 RMS amplitudes | `notebooks/Fig5_S6_amplitudes_from_csv.ipynb`, `scripts/compose_figure_s6.py` | From recovered CSV; complete panel assembly included |
 | S7 Geological map | | Map from Fiske et al. (1964) |
-| S8 Lidar | `notebooks/LIdar-map.ipynb` | Needs lidar file |
+| S8 Lidar | `notebooks/LIdar-map.ipynb` | Code and all 17 external lidar tiles located; execution pending |
 | S9 Surface event spectrogram | | Needs waveforms, code not included |
 
 `fig5_S6_channel_amplitudes.csv` is written by `notebooks/plotroad_plusamplitudes_revision_review.ipynb`, which reads the waveforms. The station table was exported with `template-matching/export_cc_timeseries.py`; the DAS table was exported with `template-matching/export_legacy_das_cc.py` after verifying every original timestamp and the original incomplete-window rule. Both inputs are now included.
