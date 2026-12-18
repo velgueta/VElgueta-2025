@@ -227,11 +227,15 @@
     },
     {
       "repository_path": "template-matching/stations_near_fiber/run_template_matching.py",
-      "source_path": "/home/velgueta/notebooks/RainierDas/TM-seismometerdata/main_template_matching_algorithm_seis.py",
-      "source_sha256": "3f6ecdcf6c391ea8470cea55f39421584d77d549c212cc8710256ca03daaecb3",
-      "repository_sha256": "496d114936b00bf08f690863ede3f00382ff6c3dc5603be844392086aabe36ba",
-      "transformation": "English module filenames/imports; comments removed and multiline-string trailing whitespace normalized. Driver/detector output roots require explicit environment variables. Merge diagnostics and output filename translated to English. Only applicable changes made per file; scientific station order including repeated MILD, calculations, dates and thresholds preserved.",
-      "status": "AST checked after the documented import, diagnostic, output-path and string-whitespace changes; no correlations rerun"
+      "source_path": "/tmp/rainier-station-tm-full-validation/code/main_template_matching_algorithm_seis.py",
+      "source_sha256": "6f27f0b65f3e9534190bfd08e9805d97d48c2a6ae3336747c443a595d0fe76fe",
+      "repository_sha256": "7cc9013b108d166dc88a64bef040d2939b32e66e8fc6c761413c7a8bfc060aaa",
+      "transformation": "Remove the second MILD entry, as in the completed five-unique-station run. English module imports, explicit output environment variable and trailing-string whitespace normalization remain repository adaptations. All other scientific computations and parameters are unchanged.",
+      "status": "AST matches the completed five-unique-station run after documented repository adaptations.",
+      "original_recovered_source": {
+        "path": "/home/velgueta/notebooks/RainierDas/TM-seismometerdata/main_template_matching_algorithm_seis.py",
+        "sha256": "3f6ecdcf6c391ea8470cea55f39421584d77d549c212cc8710256ca03daaecb3"
+      }
     },
     {
       "repository_path": "template-matching/stations_near_fiber/station_analysis.py",
@@ -267,11 +271,11 @@
     },
     {
       "repository_path": "text-file/template_matching/station_TM_MAD15_hits.csv",
-      "source_path": "/data/data4/veronica-scratch-rainier/swarm_august2023/results_cc_seis_test_noisefloor/CC_5sec-tem_2023-08-23_21.00-2023-11-23_21.00/detecciones_MAD_15/*_detections_MAD15.csv",
+      "source_path": "/home/velgueta/rainier_station_tm_five_unique_validation/CC_5sec-tem_2023-08-23_21.00-2023-11-23_21.00/detecciones_MAD_15/*_detections_MAD15.csv",
       "source_sha256": null,
-      "repository_sha256": "0e3090f6e441087a939a46854841c52e0280cb372243c91171d3d101359dd57f",
-      "transformation": "Concatenated 50 saved per-template detection CSVs, preserving all time and CC text and adding template_id/source_csv. Individual input hashes are in station_template_matching_recovery.json.",
-      "status": "2154 saved hits; no threshold recomputation or new classifications"
+      "repository_sha256": "8c904da39285e00aa6633971cd3eecf7ff75f70f65225c6a13f5b753face67f7",
+      "transformation": "Concatenated the 50 completed five-unique-station MAD15 CSVs, preserving time/CC text and adding template_id/source_csv. Per-source hashes are in station_tm_five_unique_run.json.",
+      "status": "2111 saved hits from the completed corrected run; selection has no manual additions."
     },
     {
       "repository_path": "docs/station_tm_upstream_validation.json",
@@ -285,9 +289,25 @@
       "repository_path": "docs/station_tm_92_provenance.json",
       "source_path": "Read-only server audit of original source, saved CC/cache summary, MAD15 hits, final CSV and scoped IPython history metadata.",
       "source_sha256": "98f3436ff7c68bd591713805c5373ee773d0eb0bd3499f8aeb154581f7fc6ae1",
-      "repository_sha256": "98f3436ff7c68bd591713805c5373ee773d0eb0bd3499f8aeb154581f7fc6ae1",
+      "repository_sha256": "a69f7727166783555bfc42d87e13c82c82b1a54ea137cf5e0b8d722a2eca9235",
       "transformation": "Unchanged JSON stdout from the read-only provenance audit. No waveform samples, correlation recomputation or full personal history included.",
-      "status": "All 92 retained events traced to their saved per-template hits; exact launch-time script snapshot not found."
+      "status": "Historical audit at commit 7857d41; current catalog documented in station_tm_five_unique_run.json."
+    },
+    {
+      "repository_path": "text-file/catalogs/TM_stations_92.csv",
+      "source_path": "/home/velgueta/rainier_station_tm_five_unique_validation/CC_5sec-tem_2023-08-23_21.00-2023-11-23_21.00/detecciones_MAD_15/detecciones_global_dedup_6s.csv",
+      "source_sha256": "3ffd586c00e6bb613d89e21588ae0103fe3d53871823464c3979b7ae1cf7158d",
+      "repository_sha256": "3ffd586c00e6bb613d89e21588ae0103fe3d53871823464c3979b7ae1cf7158d",
+      "transformation": "Byte-identical copy of the selected server catalog.",
+      "status": "Current five-unique-station run."
+    },
+    {
+      "repository_path": "docs/station_tm_five_unique_run.json",
+      "source_path": "Completed run metadata and read-only server CSV/code checks",
+      "source_sha256": null,
+      "repository_sha256": "621e007da2c14ee7fcca27d724582a2943959f1381dfc022a06ea731c3db90ef",
+      "transformation": "English run and validation report; no raw data.",
+      "status": "Current five-unique-station run."
     }
   ],
   "validation": {
@@ -321,7 +341,8 @@
     "known_missing_inputs": [
       "text-file/figS3_lag_times.csv"
     ],
-    "raw_processing_scope": "One 200-Hz minute for preserved RMS extraction; six example minutes for Figures 3/7 plots. No association or template-matching reruns.",
-    "checks_are_chronological": true
+    "raw_processing_scope": "Original collection: RMS and example waveform plots, plus a bounded correlation comparison. Subsequent authorized full station TM rerun: 92 daily blocks and 50 templates with five unique stations, completed 18 December 2026; see station_tm_five_unique_run.json.",
+    "checks_are_chronological": true,
+    "completed_five_unique_station_TM": "18 December: current station workflow uses five unique stations. Completed 92-block run; 2111 saved MAD15 hits reproduce 92 automatic detections. No original-only manual additions; current code AST matches executed sources after documented repository adaptations. See station_tm_five_unique_run.json."
   }
 }

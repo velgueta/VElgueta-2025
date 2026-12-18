@@ -41,7 +41,7 @@ See `../docs/server_source_manifest.json` for source and destination hashes.
 | `PyOcto_five_stations_354.csv` | 354 | ELEP picks at CC.KAUT, UW.LON, CC.MILD, CC.PARA and UW.RER |
 | `PyOcto_all_stations_1495.csv` | 1495 | ELEP picks at all stations |
 | `TM_DAS_85.csv` | 85 | DAS template matching, CC > 0.07. Includes 19 artifacts on 16-17 November; 66 remain without them |
-| `TM_stations_92.csv` | 92 | Station template matching |
+| `TM_stations_92.csv` | 92 | Current automatic station TM: KAUT, LON, MILD, PARA and RER once each; median + 15 MAD |
 | `ComCat_regional_942.csv` | 942 | ComCat earthquakes, 45-48 N and 123-120 W. 216 are within 25 km |
 
 Times are as produced. DAS times from 9 November 2023 onward are 16.1 s early; the
@@ -88,13 +88,15 @@ Input hashes and station/date accounting are in `../docs/figure1_map_inputs.json
 
 ## Station template-matching saved hits
 
-`template_matching/station_TM_MAD15_hits.csv` combines 2,154 saved hits from
-50 per-template MAD15 CSVs, preserving the original time/CC text and retaining
-`template_id` and `source_csv`. Individual source hashes and the exact driver
-configuration are in `../docs/station_template_matching_recovery.json`.
-The recovered 6-second merger selects the same 92 events as
-`catalogs/TM_stations_92.csv`; one CC value differs by approximately 1e-16 after
-local pandas float parsing/serialization. The original final server catalog
-itself is byte-identical to that existing repository CSV, which is unchanged.
+`template_matching/station_TM_MAD15_hits.csv` combines 2,111 saved hits from
+50 per-template MAD15 CSVs from the completed five-unique-station run,
+preserving time/CC text and retaining `template_id` and `source_csv`.
+Individual source hashes and the current configuration are in
+`../docs/station_tm_five_unique_run.json`. The recovered 6-second merger selects
+the same 92 detections as `catalogs/TM_stations_92.csv`; pandas versions may
+introduce tiny CC serialization differences. The canonical catalog itself is
+byte-identical to the new server CSV. It does not include manual additions
+from the earlier weighting. The old catalog and 2,154-hit table remain in Git
+history at commit `7857d41`.
 Use `../template-matching/stations_near_fiber/reproduce_catalog.py` to regenerate
 the selection without waveform access or correlation processing.

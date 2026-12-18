@@ -474,5 +474,7 @@
   "full_validation_output_directories_exist": {
     "/home/velgueta/rainier_station_tm_full_validation_results": false,
     "/home/velgueta/rainier_station_tm_five_unique_validation": false
-  }
+  },
+  "scope": "Historical repeated-MILD catalog at commit 7857d41; not the current selected catalog.",
+  "current_run_report": "docs/station_tm_five_unique_run.json"
 }

@@ -1,5 +1,12 @@
 # Provenance of the 92-event station template-matching catalog
 
+**Historical audit:** this document describes the earlier repeated-MILD
+catalog at commit `7857d41`. The canonical catalog has since been replaced by
+the completed five-unique-station run. Use
+[`station_tm_five_unique_run.json`](station_tm_five_unique_run.json) for current
+provenance. Statements below about a paused run and an unchanged repository
+catalog describe the audit at that earlier point, not the current workflow.
+
 This investigation read existing files, source/checkpoint versions, relevant
 execution-history entries and saved metadata. It did not download waveforms,
 calculate new correlations or start a full/corrected run. The previously

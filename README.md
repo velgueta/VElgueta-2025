@@ -83,10 +83,14 @@ timestamp and the original incomplete-window rule. Both inputs are now included.
 
 The recovered [station template-matching pipeline near the fiber](template-matching/stations_near_fiber/README.md)
 includes the correlation driver, MAD15 detector and 6-second consolidation
-linked to the saved 92-event station catalog. Its exact station list has five
-distinct stations and repeats MILD as a sixth column; that source configuration
-is preserved and documented. The saved hits reproduce the event selections
-without rerunning correlations.
+linked to the current 92-detection station catalog. The completed three-month
+run uses KAUT, LON, MILD, PARA and RER once each, with the unchanged median +
+15 MAD detection rule. The canonical CSV and compact 2,111-hit table replace
+the earlier repeated-MILD results; earlier versions remain in Git history.
+Saved hits reproduce the selection without rerunning correlations. See
+[`docs/station_tm_five_unique_run.json`](docs/station_tm_five_unique_run.json).
+The Figure 8 station CC display table still represents the earlier cache;
+this catalog update does not regenerate manuscript figures.
 
 The 17 December collection added the station CC table, saved lag candidates,
 and the server TM driver/helper snapshot. See
