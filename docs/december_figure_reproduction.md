@@ -96,7 +96,7 @@ for exact source paths, hashes, transformations and completed validation.
 
 ## Current archive paths and recovered waveform notebooks
 
-`notebooks/Fig3_earthquake_waveforms.ipynb` and
+`notebooks/plot-regionalandlocal-quakes-paper.ipynb` and
 `notebooks/Fig7_ELEP_phase_picks.ipynb` recover the server's origin-time/strain
 plotting variants. Set `RAINIER_RAW_ROOT` to the archive root. The current server
 root is `/1-fnp/petasaur/jbod1/rainier`, not the obsolete `p-jbod1` spelling.

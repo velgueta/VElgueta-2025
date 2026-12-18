@@ -14,13 +14,17 @@ Raw waveforms and lidar can remain outside GitHub. Their locations and exact
 inputs must be documented. Manually assembled figures are checked panel by
 panel; they do not require one combined notebook.
 
+Only the plotting entry points below are designated for the current manuscript.
+The [code/version guide](current_figure_code.md) explains direct replacements,
+retained historical notebooks and separate table-generation helpers.
+
 ## Main figures
 
 | Figure | Subject | Code in the repository | Inputs accounted for | Status / remaining work |
 | --- | --- | --- | --- | --- |
 | 1 | Cable and seismicity maps | `notebooks/Locate_Cable_Paradise-Ashford.ipynb`; `notebooks/Map_seisRainier.ipynb` | Cable/GPS/tap tables and all five Figure 1b inputs are present. | **Partial.** Figure 1b source/input audit completed; GMT rendering not repeated here. Record the final Figure 1a background/annotations and manual assembly provenance. See `figure1_map_accountability.md`. |
 | 2 | Traffic, snowplow and bridge | `bridge/resonances-computing.py`; `bridge/Bridge_plot.ipynb` for 2c | Bridge processing is present; exact waveform/derived inputs have not been validated for final reproduction. | **Partial.** Identify the final 2a/2b panel sources and inputs; validate the bridge panel inputs. Manual assembly is acceptable. |
-| 3 | Local, volcanic and regional earthquakes | `notebooks/Fig3_earthquake_waveforms.ipynb` | Original 200-Hz waveform examples located on the server; archive root configurable. | **Tested with external data.** No raw waveforms are included in GitHub. |
+| 3 | Local, volcanic and regional earthquakes | `notebooks/plot-regionalandlocal-quakes-paper.ipynb` | Original 200-Hz waveform examples located on the server; archive root configurable. | **Tested with external data.** No raw waveforms are included in GitHub. |
 | 4 | September 1 surface event | Final plotting source unidentified. | Final DAS/UW.LON input selection not verified. | **Incomplete.** Identify the final panel code/workflow and exact waveform inputs. |
 | 5 | Cable parameters and earthquake amplitudes | `notebooks/Fig5_S6_amplitudes_from_csv.ipynb` | `text-file/fig5_S6_channel_amplitudes.csv`, cable and slope tables are present. | **Tested from CSV.** Resolve the documented noise-offset difference with the text. |
 | 6 | Detectability / LDA | `notebooks/LDA-plots.ipynb` | `text-file/3firstmonths_newdistance_updatedsept28.csv` is present. | **Tested from CSV.** The portable notebook fixes the resampling seed. |

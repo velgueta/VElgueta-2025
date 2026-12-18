@@ -1,5 +1,10 @@
 # Notebook revision index
 
+This is an index of retained working copies, not the current paper's execution
+list. Use the [figure checklist](../docs/figure_reproducibility_checklist.md) and
+[code/version guide](../docs/current_figure_code.md) for the designated plotting
+entry points. Distinct processing and exploratory workflows remain available.
+
 All changes on this branch require author review before merging into main.
 
 | Analysis | File | Status |

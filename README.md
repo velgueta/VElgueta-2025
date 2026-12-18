@@ -27,7 +27,10 @@ pip install -r requirements.txt
 jupyter lab
 ```
 
-Open a notebook from the table and choose **Run All**. Figures are written to `figures/`.
+Choose a current figure entry point from the checklist below. For entries with
+the required inputs available, open that notebook and choose **Run All**.
+Figures are written to `figures/`. Other historical or exploratory notebooks
+are retained separately and are not a general Run All workflow.
 
 ## Figures
 
@@ -39,6 +42,10 @@ remaining dependencies. The complete inventory and reference hashes are included
 This branch is a collection in progress, not a claim that every final figure is
 already reproducible.
 
+See [current code and historical versions](docs/current_figure_code.md) for the
+replacement policy: update direct successors in place, retain unrelated work,
+and use one designated plotting entry point per figure (shared for Figures 5/S6).
+
 **From CSV**: runs with the tables in this repository.
 **Needs table**: the plotting code is here, but one table still has to be added.
 **Needs waveforms**: draws DAS or seismometer data, which are in the data archive and not in this repository.
@@ -49,7 +56,7 @@ already reproducible.
 | 1b Seismicity | `notebooks/Map_seisRainier.ipynb` | Panel source and all inputs documented; downloads topography via GMT; see map accountability |
 | 2a, 2b Traffic, snowplow | | Needs waveforms, code not included |
 | 2c Bridge resonance | `bridge/resonances-computing.py`, `bridge/Bridge_plot.ipynb` | Needs waveforms |
-| 3 Earthquake types | `notebooks/Fig3_earthquake_waveforms.ipynb` | Recovered origin-time/strain code; external waveforms |
+| 3 Earthquake types | `notebooks/plot-regionalandlocal-quakes-paper.ipynb` | Recovered origin-time/strain code; external waveforms |
 | 4 Surface event | | Needs waveforms, code not included |
 | 5 Parameters along the cable | `notebooks/Fig5_S6_amplitudes_from_csv.ipynb` | From recovered CSV; original noise setting documented |
 | 6 Detectability | `notebooks/LDA-plots.ipynb` | From CSV |
@@ -66,7 +73,13 @@ already reproducible.
 | S8 Lidar | `notebooks/LIdar-map.ipynb` | Code and all 17 external lidar tiles located; execution pending |
 | S9 Surface event spectrogram | | Needs waveforms, code not included |
 
-`fig5_S6_channel_amplitudes.csv` is written by `notebooks/plotroad_plusamplitudes_revision_review.ipynb`, which reads the waveforms. The station table was exported with `template-matching/export_cc_timeseries.py`; the DAS table was exported with `template-matching/export_legacy_das_cc.py` after verifying every original timestamp and the original incomplete-window rule. Both inputs are now included.
+`fig5_S6_channel_amplitudes.csv` can be regenerated with
+`scripts/export_channel_amplitudes.py`, which preserves the calculation from
+`notebooks/plotroad_plusamplitudes_revision_review.ipynb` and reads external
+waveforms and picks. The station table was exported with
+`template-matching/export_cc_timeseries.py`; the DAS table was exported with
+`template-matching/export_legacy_das_cc.py` after verifying every original
+timestamp and the original incomplete-window rule. Both inputs are now included.
 
 The 17 December collection added the station CC table, saved lag candidates,
 and the server TM driver/helper snapshot. See
