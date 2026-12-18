@@ -163,3 +163,25 @@ notebook-directory source files, and five scratch/home source files, without
 executing processing. These bounded scans found no further verified exact sources
 for the outstanding panels. A separate local source/table search found the
 257-row manually reviewed lag candidate described above.
+
+## Further checks after the PR was opened
+
+A content-based search of 663 notebook/script sources checked weather,
+surface-event, origin-time and saved-amplitude terms. This located an additional
+origin-time plotting variant in the server's
+`RainierDas/Notebooks/Phase-picking/Phasepicking-plots.ipynb`, code cell 6. It uses
+2-9 Hz, strain conversion and 0-10 seconds after the reference origin. Its first
+panel reference is `2023-08-27 10:10:23`, whereas the December Figure 7 caption
+says 10:10:24. The source timing was not changed or certified as the final v6
+plot. The surface/weather final source versions remain unresolved.
+
+The saved amplitude windows in
+`/home/velgueta/notebooks/project_Mt-Rainier_DAS/Notebooks/` were inspected without
+copying them into the repository. `pwave.npy` has shape (360, 4494) and
+`swave.npy` has shape (260, 4494); these are older windows, not a verified copy of
+the final 1.5-second phase-pick extraction. `noisetest.npy` has shape
+(12000, 4494) and **zero finite samples**. Consequently it cannot recover the
+missing noise RMS values. `variables_plot.npz` contains older geometry/SNR arrays,
+not the required P/S/noise RMS table. These caches were not substituted for the
+final table. The configured 200-Hz input for 27 August 2023 at 10:10 UTC remains
+unlocated at the original path and aliases checked.
