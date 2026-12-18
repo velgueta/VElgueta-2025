@@ -111,7 +111,7 @@ final `figS3_lag_times.csv` input. No final point selection is inferred.
 | --- | --- |
 | 2a traffic / 2b snowplow | `RainierDas/Notebooks/MORA-PLOTS.ipynb` and `Visualizationwaveforms-Rainier.ipynb` contain related waveform display examples. Their active February examples use 2-10 Hz, whereas the supplied caption describes 1-10 Hz traffic and a five-minute 1.5-5 Hz snowplow panel. The exact pair of panels was not verified. |
 | 4 surface event | `DAS+seimo-crosscorrelation-surface event.ipynb` and `DAS+seimo-crosscorrelation-surfaces_events.ipynb` contain related batch/plotting code. Their configured dates, station choices and filters do not establish the exact 1 September 2023 03:40:19 UTC UW.LON panel described in the caption. |
-| 9 noise correlations | Rainier correlation processing is already in `cc/`. NoiseDas plotting examples were located, but `src/plot_moveout.py` points to a Melbourne example and uses 1-10 Hz; it was not relabeled as the Rainier 0.5-10 Hz panel. The final cross-correlation/autocorrelation/weather composite plotting source was not recovered. |
+| 9 noise correlations | Rainier correlation processing is already in `cc/`. NoiseDas plotting examples were located, but `src/plot_moveout.py` points to a Melbourne example and uses 1-10 Hz; it was not relabeled as the Rainier 0.5-10 Hz panel. The underlying plotted panel sources and derived inputs were not verified; final assembly can be manual and does not require a combined notebook. |
 | S9 surface-event spectrogram | No verified plotting source for the captioned 1 September event was recovered. Other surface-event and SSA examples were not substituted. |
 
 These related working notebooks were not added as purported final figure
@@ -211,3 +211,18 @@ interval ends on 23 November at 21:00 UTC, while the Figure 8 caption says
 22 November. The amplitude calculation uses source coordinates 46.7722,
 -121.9588 and depth 9.5 km; the Figure 3 local-event caption gives different
 epicentral coordinates. These original settings were not changed.
+
+## Author clarification: panel assembly and Figure 1b
+
+Figure 1 is author-confirmed as manually assembled, with panel 1b made by
+Veronica using Map_seisRainier. Related collaborative figures should be tracked
+by panel sources/inputs and final assembly; absence of a single combined
+notebook is not sufficient to declare the science code missing. Exact ownership
+of Figure 2 and the ambiguous final-two-figure reference is left unassigned.
+
+The Mac authoring map contains two input/plot layers omitted from the earlier
+portable copy. Their original 47-row swarm and one-row template CSVs were
+recovered from the server and their plotting calls restored with the original
+region/settings. A deterministic input audit and detailed accountability note
+record all hashes, catalog coverage, station epochs, alternate server-map region,
+and assembly steps without filtering or updating the original observations.

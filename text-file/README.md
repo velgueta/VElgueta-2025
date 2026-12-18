@@ -77,3 +77,11 @@ external inputs; `../docs/channel_amplitudes_recovery.json` records provenance.
 `fig8_cc_DAS.csv` contains 8,536 plotting samples (303,009 bytes). Its block
 ordering and all original timestamps were verified; see
 `../docs/das_cc_recovery.json`. Both Figure 8 inputs are present.
+
+## Figure 1b original overlay layers
+
+`fig1b_swarm_events.csv` (47 rows, 6,157 bytes) and
+`fig1b_template_event.csv` (one row, 229 bytes) are byte-identical server input
+copies used in the author's Map_seisRainier notebook. They can overlap the main
+487-row catalog. Their plotting rows are not counts of additional earthquakes.
+Input hashes and station/date accounting are in `../docs/figure1_map_inputs.json`.

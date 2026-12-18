@@ -45,14 +45,14 @@ rules. No scientific settings were changed during this collection.
 
 | Figure | Remaining dependency |
 | --- | --- |
-| 1 | Final background/annotations and assembly of the two map panels; panel source code is present. |
-| 2 | Exact traffic and snowplow plotting sources plus waveform examples. Bridge processing is present. |
+| 1 | Author-confirmed manual assembly. Figure 1b code and all original input layers are accounted for; see figure1_map_accountability.md. Background/labels and final assembly are documented separately. |
+| 2 | Identify traffic/snowplow panel sources or supplied assets and inputs. Bridge processing is present. Manual assembly does not require a combined notebook. |
 | 3 | Recovered origin-time/strain notebook executed successfully with original server examples; waveforms remain external. |
 | 4 | Exact September 1 UW.LON/DAS surface-event plot source and waveform examples. |
 | 5, S6 | Table and plotting now recovered; source uses 10-second noise offset versus 5 seconds in the December text. No value was changed to resolve that discrepancy. |
 | 7 | Origin-time code and four pick CSVs now recovered; external waveforms remain external. The one-second first-panel reference/caption difference is preserved and documented. |
 | 8 | Both CC CSVs now recovered; full notebook executed and timing provenance recorded. |
-| 9 | Final CCF/ACF/weather composite source and its derived inputs; correlation-processing code is present. |
+| 9 | Identify the plotted CCF/ACF/weather panel sources or assets and derived inputs. Processing is present; final assembly can be manual. |
 | S1 | External DAS/seismometer waveform examples. |
 | S2 | Cited construction illustration, rather than a numerical calculation. |
 | S3 | Verified final lag table and manual-selection rule. Saved candidates are separate below. |
@@ -130,3 +130,11 @@ For S8 set `RAINIER_LIDAR_DIR` to the external tile directory. The source
 `buffer_m = 100`, projection, merge, slope and sampling settings are preserved.
 Raw GeoTIFFs are excluded from the repository; `lidar_input_inventory.json` lists
 the 17 located files. Plot/derived outputs now go to `figures/`, not Downloads.
+
+## Author-assembled panels
+
+The author clarified that panels were sometimes prepared separately by Veronica
+and Manuelka, then merged. Figure 1b is confirmed as Veronica's Map_seisRainier
+contribution. Manual assembly is not treated as requiring a missing combined
+notebook. See `panel_assembly_provenance.md` for confirmed versus unassigned
+contributions and `figure1_map_accountability.md` for the audited map chain.
