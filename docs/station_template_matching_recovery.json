@@ -421,5 +421,14 @@
       },
       "note": "Saved counts concern active columns; they do not by themselves identify distinct stations."
     }
+  },
+  "provenance_audit": {
+    "report": "docs/station_tm_92_provenance.md",
+    "machine_readable_evidence": "docs/station_tm_92_provenance.json",
+    "all_92_events_traced_to_saved_MAD15_hits": true,
+    "source_identification": "Best-supported retained driver: main_template_matching_algorithm_seis.py, source SHA256 3f6ecdcf6c391ea8470cea55f39421584d77d549c212cc8710256ca03daaecb3. Its six-column list has five distinct stations and repeats MILD.",
+    "limitation": "No immutable launch-time source snapshot or complete launch command found; identification combines code/cache timestamps, saved column counts and prior short numerical validation.",
+    "new_runs_launched_for_this_audit": false,
+    "prepared_full_run_status": "paused_do_not_launch"
   }
 }

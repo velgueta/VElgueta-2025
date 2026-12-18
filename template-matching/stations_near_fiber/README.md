@@ -108,3 +108,14 @@ short upstream comparison additionally checks the correlation source on one
 segment. Neither check is a full regeneration of the 92-event catalog from all
 three months of waveforms. A complete run using copies of the original scripts
 and a separate output directory is prepared but has not been launched.
+
+## Provenance of the 92-event catalog
+
+The [read-only provenance audit](../../docs/station_tm_92_provenance.md) traces
+all 92 events to the original MAD15 hit files and records the code/cache
+chronology, exact source hash and station-average evidence. The retained driver
+is the best-supported source for this cache; no immutable launch-time script
+snapshot or full launch command was found. The evidence supports five distinct
+stations with MILD contributing twice, rather than an unqualified claim of five
+equally weighted stations. No new full or corrected run was launched; the
+prepared job is paused under the author's current instruction.
