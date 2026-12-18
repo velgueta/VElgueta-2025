@@ -85,3 +85,16 @@ ordering and all original timestamps were verified; see
 copies used in the author's Map_seisRainier notebook. They can overlap the main
 487-row catalog. Their plotting rows are not counts of additional earthquakes.
 Input hashes and station/date accounting are in `../docs/figure1_map_inputs.json`.
+
+## Station template-matching saved hits
+
+`template_matching/station_TM_MAD15_hits.csv` combines 2,154 saved hits from
+50 per-template MAD15 CSVs, preserving the original time/CC text and retaining
+`template_id` and `source_csv`. Individual source hashes and the exact driver
+configuration are in `../docs/station_template_matching_recovery.json`.
+The recovered 6-second merger selects the same 92 events as
+`catalogs/TM_stations_92.csv`; one CC value differs by approximately 1e-16 after
+local pandas float parsing/serialization. The original final server catalog
+itself is byte-identical to that existing repository CSV, which is unchanged.
+Use `../template-matching/stations_near_fiber/reproduce_catalog.py` to regenerate
+the selection without waveform access or correlation processing.

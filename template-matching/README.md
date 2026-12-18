@@ -1,5 +1,19 @@
 # Template-matching versions under review
 
+## Station workflow near the DAS fiber
+
+Use [`stations_near_fiber/`](stations_near_fiber/README.md) for the recovered
+three-month station driver, its matching helpers, the actual MAD15 detector and
+6-second consolidation. The final server CSV is byte-identical to the existing
+`TM_stations_92.csv`. A compact saved-hits table permits reproduction of its
+92 selected events without downloading waveforms or recomputing correlations.
+
+The active list has five distinct stations: KAUT, LON, MILD, PARA and RER.
+MILD appears twice, giving six correlation columns. The duplicate and the
+source spelling MILD (rather than MILK) remain unchanged and are explicitly
+documented. The older mixed-station notebook below is retained for historical
+context and is not the designated near-fiber correlation driver.
+
 ## Server source recovered on 17 December 2026
 
 `server_sources/` contains the same-directory server driver/helper snapshot,
@@ -37,8 +51,9 @@ file is the production version used for the revised manuscript.
 
 1. Confirm the actual DAS production driver and helper versions from the server.
 2. Reconcile the 2-10 Hz filter and 35-km template query with the manuscript.
-3. Obtain the five-station TM production configuration; do not infer it from
-   example station lists or rewrite historical lists without evidence.
+3. Review the recovered near-fiber source's repeated MILD column before calling
+   its minimum active-column criterion a distinct-station requirement. The
+   saved workflow is now supplied; no station list has been inferred or changed.
 4. Trace the final 85 DAS and 92 station detections to their saved source CSVs and
    the subsequent regional-screening/manual-review tables.
 5. Run a small waveform example with the required data before a full rerun.

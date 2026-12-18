@@ -226,3 +226,23 @@ recovered from the server and their plotting calls restored with the original
 region/settings. A deterministic input audit and detailed accountability note
 record all hashes, catalog coverage, station epochs, alternate server-map region,
 and assembly steps without filtering or updating the original observations.
+
+## Follow-up: station template matching near the fiber
+
+Recovered `main_template_matching_algorithm_seis.py` and its two correlation
+modules from `/home/velgueta/notebooks/RainierDas/TM-seismometerdata/`. The active
+list is KAUT, LON, MILD, PARA, MILD, RER: five distinct stations and six columns.
+The repeated MILD and the source station spelling are preserved. Active-column
+counts and network averaging therefore must not be described as operating only
+on distinct stations.
+
+The same three-month output directory contains `run_detection_MAD15.py` and
+`detecciones_MAD_15/merge_detections_6s_keepmax.py`. Its final 92-row CSV is
+byte-identical to `text-file/catalogs/TM_stations_92.csv`. Restoring its 2,154
+saved hits and running the recovered merger reproduces all 92 event selections;
+one CC text value differs by approximately 1e-16 with local pandas serialization.
+The existing paper catalog remains unchanged. The recovered scripts and compact
+reproduction utility are in `template-matching/stations_near_fiber/`; source
+hashes, transformations and validation are recorded in
+`station_template_matching_recovery.json`. No original files were modified and
+no waveform downloads or correlations were run.

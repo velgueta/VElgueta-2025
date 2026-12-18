@@ -81,6 +81,13 @@ waveforms and picks. The station table was exported with
 `template-matching/export_legacy_das_cc.py` after verifying every original
 timestamp and the original incomplete-window rule. Both inputs are now included.
 
+The recovered [station template-matching pipeline near the fiber](template-matching/stations_near_fiber/README.md)
+includes the correlation driver, MAD15 detector and 6-second consolidation
+linked to the saved 92-event station catalog. Its exact station list has five
+distinct stations and repeats MILD as a sixth column; that source configuration
+is preserved and documented. The saved hits reproduce the event selections
+without rerunning correlations.
+
 The 17 December collection added the station CC table, saved lag candidates,
 and the server TM driver/helper snapshot. See
 [`docs/server_recovery_report.md`](docs/server_recovery_report.md) for recovered

@@ -224,6 +224,54 @@
       "repository_sha256": "b9a46e3dbfe9256f600b011c5f650f9dc8baed98e5093f6d8553e852b85a40b1",
       "source_type": "standard-library bookkeeping audit; no map filtering or catalog replacement",
       "status": "executed; deterministic output verified"
+    },
+    {
+      "repository_path": "template-matching/stations_near_fiber/run_template_matching.py",
+      "source_path": "/home/velgueta/notebooks/RainierDas/TM-seismometerdata/main_template_matching_algorithm_seis.py",
+      "source_sha256": "3f6ecdcf6c391ea8470cea55f39421584d77d549c212cc8710256ca03daaecb3",
+      "repository_sha256": "496d114936b00bf08f690863ede3f00382ff6c3dc5603be844392086aabe36ba",
+      "transformation": "English module filenames/imports; comments removed and multiline-string trailing whitespace normalized. Driver/detector output roots require explicit environment variables. Merge diagnostics and output filename translated to English. Only applicable changes made per file; scientific station order including repeated MILD, calculations, dates and thresholds preserved.",
+      "status": "AST checked after the documented import, diagnostic, output-path and string-whitespace changes; no correlations rerun"
+    },
+    {
+      "repository_path": "template-matching/stations_near_fiber/station_analysis.py",
+      "source_path": "/home/velgueta/notebooks/RainierDas/TM-seismometerdata/getanalisisfiles_seis.py",
+      "source_sha256": "9d4273989111c4daea3f250b31e2966980bfafe2aeaf93b22916e9747b7764a7",
+      "repository_sha256": "267d65568d8d347d6737f49f5da2295881411cccac02b404e4600bd49a0c0297",
+      "transformation": "English module filenames/imports; comments removed and multiline-string trailing whitespace normalized. Driver/detector output roots require explicit environment variables. Merge diagnostics and output filename translated to English. Only applicable changes made per file; scientific station order including repeated MILD, calculations, dates and thresholds preserved.",
+      "status": "AST checked after the documented import, diagnostic, output-path and string-whitespace changes; no correlations rerun"
+    },
+    {
+      "repository_path": "template-matching/stations_near_fiber/station_correlation.py",
+      "source_path": "/home/velgueta/notebooks/RainierDas/TM-seismometerdata/templatematching_seis.py",
+      "source_sha256": "e50a41dc3d2cd72ae53d6627eb7071947a01f4b86cd5f185a4f61116894910e5",
+      "repository_sha256": "6cbdc253c9ea48042111d59f64387cfe90cd930392d4bce3779d556c93c1ad0f",
+      "transformation": "English module filenames/imports; comments removed and multiline-string trailing whitespace normalized. Driver/detector output roots require explicit environment variables. Merge diagnostics and output filename translated to English. Only applicable changes made per file; scientific station order including repeated MILD, calculations, dates and thresholds preserved.",
+      "status": "AST checked after the documented import, diagnostic, output-path and string-whitespace changes; no correlations rerun"
+    },
+    {
+      "repository_path": "template-matching/stations_near_fiber/detect_MAD15.py",
+      "source_path": "/data/data4/veronica-scratch-rainier/swarm_august2023/results_cc_seis_test_noisefloor/CC_5sec-tem_2023-08-23_21.00-2023-11-23_21.00/run_detection_MAD15.py",
+      "source_sha256": "31cccb77e5d4b31b879ad5a93d61fa82b18f48493fb61282f603066e98dfd44d",
+      "repository_sha256": "d0fdafdfe9d9faf7f2d4f2ea93125d4a346cdd1e336fd9c89c9a4548402df00b",
+      "transformation": "English module filenames/imports; comments removed and multiline-string trailing whitespace normalized. Driver/detector output roots require explicit environment variables. Merge diagnostics and output filename translated to English. Only applicable changes made per file; scientific station order including repeated MILD, calculations, dates and thresholds preserved.",
+      "status": "AST checked after the documented import, diagnostic, output-path and string-whitespace changes; no correlations rerun"
+    },
+    {
+      "repository_path": "template-matching/stations_near_fiber/merge_detections_6s.py",
+      "source_path": "/data/data4/veronica-scratch-rainier/swarm_august2023/results_cc_seis_test_noisefloor/CC_5sec-tem_2023-08-23_21.00-2023-11-23_21.00/detecciones_MAD_15/merge_detections_6s_keepmax.py",
+      "source_sha256": "bbec68d2d59af970a00e5995786e2161a456bf03473bae6160d88e230d676f72",
+      "repository_sha256": "cf61240d6290e6e223d6e123ca1e93e699a70043351d4245f4a85250bfdad7d9",
+      "transformation": "English module filenames/imports; comments removed and multiline-string trailing whitespace normalized. Driver/detector output roots require explicit environment variables. Merge diagnostics and output filename translated to English. Only applicable changes made per file; scientific station order including repeated MILD, calculations, dates and thresholds preserved.",
+      "status": "AST checked after the documented import, diagnostic, output-path and string-whitespace changes; no correlations rerun"
+    },
+    {
+      "repository_path": "text-file/template_matching/station_TM_MAD15_hits.csv",
+      "source_path": "/data/data4/veronica-scratch-rainier/swarm_august2023/results_cc_seis_test_noisefloor/CC_5sec-tem_2023-08-23_21.00-2023-11-23_21.00/detecciones_MAD_15/*_detections_MAD15.csv",
+      "source_sha256": null,
+      "repository_sha256": "0e3090f6e441087a939a46854841c52e0280cb372243c91171d3d101359dd57f",
+      "transformation": "Concatenated 50 saved per-template detection CSVs, preserving all time and CC text and adding template_id/source_csv. Individual input hashes are in station_template_matching_recovery.json.",
+      "status": "2154 saved hits; no threshold recomputation or new classifications"
     }
   ],
   "validation": {
@@ -246,7 +294,8 @@
       "Final RMS exporter whitespace cleanup leaves its calculation AST exactly equal to original notebook cells. All added/modified CSVs in the PR checked below 5 MB; pre-existing main-branch files are outside this size check.",
       "Figure 1b panel provenance updated from author clarification. Main catalog/station tables verified byte-identical to server inputs; two original missing overlay tables restored. Standard-library audit records 487 main rows, 47 swarm rows, one template row and 48 station entries without changing selections.",
       "Map restoration: all six fig.plot calls and literal RR region match the Mac authoring notebook AST exactly. Map audit output regenerated byte-identically; native GMT rendering remains untested locally because libgmt is absent.",
-      "Current-paper code organization: the already tested Figure 3 notebook replaces its older canonical file byte for byte; the temporary station-only Figure 8 notebook is superseded by the tested full two-panel notebook. Mixed exploratory notebooks and distinct raw-data processors remain available outside the current figure entry-point list. No scientific calculations changed in this organization step."
+      "Current-paper code organization: the already tested Figure 3 notebook replaces its older canonical file byte for byte; the temporary station-only Figure 8 notebook is superseded by the tested full two-panel notebook. Mixed exploratory notebooks and distinct raw-data processors remain available outside the current figure entry-point list. No scientific calculations changed in this organization step.",
+      "Recovered near-fiber station template-matching driver/helpers, MAD15 detector and 6-second merger. All source changes limited to documented import/output/English presentation adaptations; duplicate MILD preserved. Reconstructed the 92-event station catalog from 2,154 saved per-template hits without waveform reads or correlations; detailed comparison recorded in station_template_matching_recovery.json."
     ],
     "raw_processing_executed": true,
     "full_Figure8_executed": true,

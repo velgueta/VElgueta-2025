@@ -1,0 +1,407 @@
+{
+  "source_server": "velgueta@sermeq.ess.washington.edu",
+  "sources_read_only": true,
+  "raw_data_copied": false,
+  "sources": [
+    {
+      "repository_path": "template-matching/stations_near_fiber/run_template_matching.py",
+      "source_path": "/home/velgueta/notebooks/RainierDas/TM-seismometerdata/main_template_matching_algorithm_seis.py",
+      "source_sha256": "3f6ecdcf6c391ea8470cea55f39421584d77d549c212cc8710256ca03daaecb3",
+      "repository_sha256": "496d114936b00bf08f690863ede3f00382ff6c3dc5603be844392086aabe36ba",
+      "transformation": "English module filenames/imports; comments removed and multiline-string trailing whitespace normalized. Driver/detector output roots require explicit environment variables. Merge diagnostics and output filename translated to English. Only applicable changes made per file; scientific station order including repeated MILD, calculations, dates and thresholds preserved.",
+      "status": "AST checked after the documented import, diagnostic, output-path and string-whitespace changes; no correlations rerun"
+    },
+    {
+      "repository_path": "template-matching/stations_near_fiber/station_analysis.py",
+      "source_path": "/home/velgueta/notebooks/RainierDas/TM-seismometerdata/getanalisisfiles_seis.py",
+      "source_sha256": "9d4273989111c4daea3f250b31e2966980bfafe2aeaf93b22916e9747b7764a7",
+      "repository_sha256": "267d65568d8d347d6737f49f5da2295881411cccac02b404e4600bd49a0c0297",
+      "transformation": "English module filenames/imports; comments removed and multiline-string trailing whitespace normalized. Driver/detector output roots require explicit environment variables. Merge diagnostics and output filename translated to English. Only applicable changes made per file; scientific station order including repeated MILD, calculations, dates and thresholds preserved.",
+      "status": "AST checked after the documented import, diagnostic, output-path and string-whitespace changes; no correlations rerun"
+    },
+    {
+      "repository_path": "template-matching/stations_near_fiber/station_correlation.py",
+      "source_path": "/home/velgueta/notebooks/RainierDas/TM-seismometerdata/templatematching_seis.py",
+      "source_sha256": "e50a41dc3d2cd72ae53d6627eb7071947a01f4b86cd5f185a4f61116894910e5",
+      "repository_sha256": "6cbdc253c9ea48042111d59f64387cfe90cd930392d4bce3779d556c93c1ad0f",
+      "transformation": "English module filenames/imports; comments removed and multiline-string trailing whitespace normalized. Driver/detector output roots require explicit environment variables. Merge diagnostics and output filename translated to English. Only applicable changes made per file; scientific station order including repeated MILD, calculations, dates and thresholds preserved.",
+      "status": "AST checked after the documented import, diagnostic, output-path and string-whitespace changes; no correlations rerun"
+    },
+    {
+      "repository_path": "template-matching/stations_near_fiber/detect_MAD15.py",
+      "source_path": "/data/data4/veronica-scratch-rainier/swarm_august2023/results_cc_seis_test_noisefloor/CC_5sec-tem_2023-08-23_21.00-2023-11-23_21.00/run_detection_MAD15.py",
+      "source_sha256": "31cccb77e5d4b31b879ad5a93d61fa82b18f48493fb61282f603066e98dfd44d",
+      "repository_sha256": "d0fdafdfe9d9faf7f2d4f2ea93125d4a346cdd1e336fd9c89c9a4548402df00b",
+      "transformation": "English module filenames/imports; comments removed and multiline-string trailing whitespace normalized. Driver/detector output roots require explicit environment variables. Merge diagnostics and output filename translated to English. Only applicable changes made per file; scientific station order including repeated MILD, calculations, dates and thresholds preserved.",
+      "status": "AST checked after the documented import, diagnostic, output-path and string-whitespace changes; no correlations rerun"
+    },
+    {
+      "repository_path": "template-matching/stations_near_fiber/merge_detections_6s.py",
+      "source_path": "/data/data4/veronica-scratch-rainier/swarm_august2023/results_cc_seis_test_noisefloor/CC_5sec-tem_2023-08-23_21.00-2023-11-23_21.00/detecciones_MAD_15/merge_detections_6s_keepmax.py",
+      "source_sha256": "bbec68d2d59af970a00e5995786e2161a456bf03473bae6160d88e230d676f72",
+      "repository_sha256": "cf61240d6290e6e223d6e123ca1e93e699a70043351d4245f4a85250bfdad7d9",
+      "transformation": "English module filenames/imports; comments removed and multiline-string trailing whitespace normalized. Driver/detector output roots require explicit environment variables. Merge diagnostics and output filename translated to English. Only applicable changes made per file; scientific station order including repeated MILD, calculations, dates and thresholds preserved.",
+      "status": "AST checked after the documented import, diagnostic, output-path and string-whitespace changes; no correlations rerun"
+    },
+    {
+      "repository_path": "text-file/template_matching/station_TM_MAD15_hits.csv",
+      "source_path": "/data/data4/veronica-scratch-rainier/swarm_august2023/results_cc_seis_test_noisefloor/CC_5sec-tem_2023-08-23_21.00-2023-11-23_21.00/detecciones_MAD_15/*_detections_MAD15.csv",
+      "source_sha256": null,
+      "repository_sha256": "0e3090f6e441087a939a46854841c52e0280cb372243c91171d3d101359dd57f",
+      "transformation": "Concatenated 50 saved per-template detection CSVs, preserving all time and CC text and adding template_id/source_csv. Individual input hashes are in station_template_matching_recovery.json.",
+      "status": "2154 saved hits; no threshold recomputation or new classifications"
+    }
+  ],
+  "saved_hits_sources": [
+    {
+      "path": "/data/data4/veronica-scratch-rainier/swarm_august2023/results_cc_seis_test_noisefloor/CC_5sec-tem_2023-08-23_21.00-2023-11-23_21.00/detecciones_MAD_15/20230825T060139_detections_MAD15.csv",
+      "bytes": 201,
+      "sha256": "f54bd74fabfce752d055103221ca8b59b3ad1bea36f109e0f7628f007b109286",
+      "rows": 4
+    },
+    {
+      "path": "/data/data4/veronica-scratch-rainier/swarm_august2023/results_cc_seis_test_noisefloor/CC_5sec-tem_2023-08-23_21.00-2023-11-23_21.00/detecciones_MAD_15/20230825T072316_detections_MAD15.csv",
+      "bytes": 294,
+      "sha256": "0b1d1b7840b6415e3371da69974518f79966a085a47bc20eb659fca283ac7010",
+      "rows": 6
+    },
+    {
+      "path": "/data/data4/veronica-scratch-rainier/swarm_august2023/results_cc_seis_test_noisefloor/CC_5sec-tem_2023-08-23_21.00-2023-11-23_21.00/detecciones_MAD_15/20230825T202201_detections_MAD15.csv",
+      "bytes": 13,
+      "sha256": "ee13ec3134cc1632aebf99993437a6c02052024fbd7e0271af4a7088f90f6376",
+      "rows": 0
+    },
+    {
+      "path": "/data/data4/veronica-scratch-rainier/swarm_august2023/results_cc_seis_test_noisefloor/CC_5sec-tem_2023-08-23_21.00-2023-11-23_21.00/detecciones_MAD_15/20230826T070648_detections_MAD15.csv",
+      "bytes": 60,
+      "sha256": "a737f3d4c78f4bb0c5c18efefb3427fde775e43a5d2ca136ea5cf3e7b24cdfa2",
+      "rows": 1
+    },
+    {
+      "path": "/data/data4/veronica-scratch-rainier/swarm_august2023/results_cc_seis_test_noisefloor/CC_5sec-tem_2023-08-23_21.00-2023-11-23_21.00/detecciones_MAD_15/20230826T071819_detections_MAD15.csv",
+      "bytes": 60,
+      "sha256": "67d3db7508b43f5861857aa7cbb02bc6cf32f13af1b5e57f713f3e895c46d4ca",
+      "rows": 1
+    },
+    {
+      "path": "/data/data4/veronica-scratch-rainier/swarm_august2023/results_cc_seis_test_noisefloor/CC_5sec-tem_2023-08-23_21.00-2023-11-23_21.00/detecciones_MAD_15/20230827T011213_detections_MAD15.csv",
+      "bytes": 60,
+      "sha256": "c742636709dc32d2bfa3b9ee013a8918a83a14f96fefc7e163466903865a3702",
+      "rows": 1
+    },
+    {
+      "path": "/data/data4/veronica-scratch-rainier/swarm_august2023/results_cc_seis_test_noisefloor/CC_5sec-tem_2023-08-23_21.00-2023-11-23_21.00/detecciones_MAD_15/20230827T053605_detections_MAD15.csv",
+      "bytes": 2827,
+      "sha256": "1e9d3361e877f48b2dccb4cbe6fbf54ab0eb4328000b02ce3a82033ed8ba673c",
+      "rows": 60
+    },
+    {
+      "path": "/data/data4/veronica-scratch-rainier/swarm_august2023/results_cc_seis_test_noisefloor/CC_5sec-tem_2023-08-23_21.00-2023-11-23_21.00/detecciones_MAD_15/20230827T055827_detections_MAD15.csv",
+      "bytes": 2923,
+      "sha256": "d9e3bc955b9ebf8a64734470cf0f86e2c728a1ad29b62e6c47aa48c5089d7775",
+      "rows": 62
+    },
+    {
+      "path": "/data/data4/veronica-scratch-rainier/swarm_august2023/results_cc_seis_test_noisefloor/CC_5sec-tem_2023-08-23_21.00-2023-11-23_21.00/detecciones_MAD_15/20230827T063002_detections_MAD15.csv",
+      "bytes": 2449,
+      "sha256": "254ca186d3e85cd53fcef7e8a21b948ce29d96ccc89159911c66a7d9a85ae65e",
+      "rows": 52
+    },
+    {
+      "path": "/data/data4/veronica-scratch-rainier/swarm_august2023/results_cc_seis_test_noisefloor/CC_5sec-tem_2023-08-23_21.00-2023-11-23_21.00/detecciones_MAD_15/20230827T065453_detections_MAD15.csv",
+      "bytes": 2920,
+      "sha256": "b1484669b956c9840780be81cbf9693be1d5283a894d250825208a315ee9bd69",
+      "rows": 62
+    },
+    {
+      "path": "/data/data4/veronica-scratch-rainier/swarm_august2023/results_cc_seis_test_noisefloor/CC_5sec-tem_2023-08-23_21.00-2023-11-23_21.00/detecciones_MAD_15/20230827T095808_detections_MAD15.csv",
+      "bytes": 2688,
+      "sha256": "ba161cfda51c013e4eb9fb7fbf67c35aa4c97852497092c4c27e49a6c7f09fb8",
+      "rows": 57
+    },
+    {
+      "path": "/data/data4/veronica-scratch-rainier/swarm_august2023/results_cc_seis_test_noisefloor/CC_5sec-tem_2023-08-23_21.00-2023-11-23_21.00/detecciones_MAD_15/20230827T101023_detections_MAD15.csv",
+      "bytes": 2776,
+      "sha256": "108077558c1154515e1169540f40d627e9a8a2f6141463b298a264aaf468273e",
+      "rows": 59
+    },
+    {
+      "path": "/data/data4/veronica-scratch-rainier/swarm_august2023/results_cc_seis_test_noisefloor/CC_5sec-tem_2023-08-23_21.00-2023-11-23_21.00/detecciones_MAD_15/20230827T102615_detections_MAD15.csv",
+      "bytes": 2403,
+      "sha256": "c7844a9dda7266186a064594a882fd66e8e98a16013bea47bc90b1d87560e2f2",
+      "rows": 51
+    },
+    {
+      "path": "/data/data4/veronica-scratch-rainier/swarm_august2023/results_cc_seis_test_noisefloor/CC_5sec-tem_2023-08-23_21.00-2023-11-23_21.00/detecciones_MAD_15/20230827T103348_detections_MAD15.csv",
+      "bytes": 2915,
+      "sha256": "d526d68e21a34ec4eb2e3aafb867b253ddd3f03d4ab7744678c6146b29529dfc",
+      "rows": 62
+    },
+    {
+      "path": "/data/data4/veronica-scratch-rainier/swarm_august2023/results_cc_seis_test_noisefloor/CC_5sec-tem_2023-08-23_21.00-2023-11-23_21.00/detecciones_MAD_15/20230827T103646_detections_MAD15.csv",
+      "bytes": 2781,
+      "sha256": "004dce5683a8c340f431e5ae2ec3799203040a84cbb73a4846428fb96ac30c57",
+      "rows": 59
+    },
+    {
+      "path": "/data/data4/veronica-scratch-rainier/swarm_august2023/results_cc_seis_test_noisefloor/CC_5sec-tem_2023-08-23_21.00-2023-11-23_21.00/detecciones_MAD_15/20230827T105737_detections_MAD15.csv",
+      "bytes": 2924,
+      "sha256": "6dca8495314ee7e14d500183e94ab85c9dc3e334eecfbade0411126cbc525eea",
+      "rows": 62
+    },
+    {
+      "path": "/data/data4/veronica-scratch-rainier/swarm_august2023/results_cc_seis_test_noisefloor/CC_5sec-tem_2023-08-23_21.00-2023-11-23_21.00/detecciones_MAD_15/20230827T111632_detections_MAD15.csv",
+      "bytes": 2967,
+      "sha256": "314e2f69ba6370642f3496272a69fc989b9aaf9e1c79ecc8ff015329a1060be9",
+      "rows": 63
+    },
+    {
+      "path": "/data/data4/veronica-scratch-rainier/swarm_august2023/results_cc_seis_test_noisefloor/CC_5sec-tem_2023-08-23_21.00-2023-11-23_21.00/detecciones_MAD_15/20230827T113513_detections_MAD15.csv",
+      "bytes": 3150,
+      "sha256": "74daec1aae8270f1b358bba28d1d0d5115cfafa96d899f52350e9911d01a2cb8",
+      "rows": 67
+    },
+    {
+      "path": "/data/data4/veronica-scratch-rainier/swarm_august2023/results_cc_seis_test_noisefloor/CC_5sec-tem_2023-08-23_21.00-2023-11-23_21.00/detecciones_MAD_15/20230827T113737_detections_MAD15.csv",
+      "bytes": 2596,
+      "sha256": "67e2d6b201251f7efd7714e8bd72fd4219debba5178ef20eda0614cd56b4472e",
+      "rows": 55
+    },
+    {
+      "path": "/data/data4/veronica-scratch-rainier/swarm_august2023/results_cc_seis_test_noisefloor/CC_5sec-tem_2023-08-23_21.00-2023-11-23_21.00/detecciones_MAD_15/20230827T113759_detections_MAD15.csv",
+      "bytes": 2548,
+      "sha256": "35a12dec72b66bc0e3bb79483a97e6b725bfeec4eb6030662536d73e7302323e",
+      "rows": 54
+    },
+    {
+      "path": "/data/data4/veronica-scratch-rainier/swarm_august2023/results_cc_seis_test_noisefloor/CC_5sec-tem_2023-08-23_21.00-2023-11-23_21.00/detecciones_MAD_15/20230827T114616_detections_MAD15.csv",
+      "bytes": 2028,
+      "sha256": "ddd4fbc6346715c8f8d7dfc101731b17c1f5bb085bfe7a8b770290a2aa9b6ef4",
+      "rows": 43
+    },
+    {
+      "path": "/data/data4/veronica-scratch-rainier/swarm_august2023/results_cc_seis_test_noisefloor/CC_5sec-tem_2023-08-23_21.00-2023-11-23_21.00/detecciones_MAD_15/20230827T115515_detections_MAD15.csv",
+      "bytes": 2263,
+      "sha256": "4fa00cb7d65b70b9088f003408e37a6d55005873bcea5f342a7e0aaa33056353",
+      "rows": 48
+    },
+    {
+      "path": "/data/data4/veronica-scratch-rainier/swarm_august2023/results_cc_seis_test_noisefloor/CC_5sec-tem_2023-08-23_21.00-2023-11-23_21.00/detecciones_MAD_15/20230827T123658_detections_MAD15.csv",
+      "bytes": 2546,
+      "sha256": "f1ede8f35ae852423295205f1903dc63cdca37ed541be7da5a81b718a2edbeda",
+      "rows": 54
+    },
+    {
+      "path": "/data/data4/veronica-scratch-rainier/swarm_august2023/results_cc_seis_test_noisefloor/CC_5sec-tem_2023-08-23_21.00-2023-11-23_21.00/detecciones_MAD_15/20230827T124120_detections_MAD15.csv",
+      "bytes": 3203,
+      "sha256": "8676ce006ccf86177497ac61e3d0f9589bf90fec2782e5a67ab05e8d15d1828c",
+      "rows": 68
+    },
+    {
+      "path": "/data/data4/veronica-scratch-rainier/swarm_august2023/results_cc_seis_test_noisefloor/CC_5sec-tem_2023-08-23_21.00-2023-11-23_21.00/detecciones_MAD_15/20230827T125023_detections_MAD15.csv",
+      "bytes": 2402,
+      "sha256": "9ea89abd0c8d1cbdd94816544ed41f45de1479a9570dfb78abbd93e12509ab09",
+      "rows": 51
+    },
+    {
+      "path": "/data/data4/veronica-scratch-rainier/swarm_august2023/results_cc_seis_test_noisefloor/CC_5sec-tem_2023-08-23_21.00-2023-11-23_21.00/detecciones_MAD_15/20230827T132603_detections_MAD15.csv",
+      "bytes": 2587,
+      "sha256": "087dea37f6c14bb104f23ade0307c912bf5bc1f772c68da6a2212fff47c00569",
+      "rows": 55
+    },
+    {
+      "path": "/data/data4/veronica-scratch-rainier/swarm_august2023/results_cc_seis_test_noisefloor/CC_5sec-tem_2023-08-23_21.00-2023-11-23_21.00/detecciones_MAD_15/20230827T140220_detections_MAD15.csv",
+      "bytes": 2874,
+      "sha256": "c1022be3948b9faeb91de312c68fa284a07fac9ebc94da5e4677b0da189f54ba",
+      "rows": 61
+    },
+    {
+      "path": "/data/data4/veronica-scratch-rainier/swarm_august2023/results_cc_seis_test_noisefloor/CC_5sec-tem_2023-08-23_21.00-2023-11-23_21.00/detecciones_MAD_15/20230827T200747_detections_MAD15.csv",
+      "bytes": 2826,
+      "sha256": "d32dd05ffbb6762726297f468f0895b4570054fe6e8a4000623f61a4b997975f",
+      "rows": 60
+    },
+    {
+      "path": "/data/data4/veronica-scratch-rainier/swarm_august2023/results_cc_seis_test_noisefloor/CC_5sec-tem_2023-08-23_21.00-2023-11-23_21.00/detecciones_MAD_15/20230828T012508_detections_MAD15.csv",
+      "bytes": 2450,
+      "sha256": "43ec0520a034d98f995a59f27cfdcfb15f943293fe62561366447d177e543e8f",
+      "rows": 52
+    },
+    {
+      "path": "/data/data4/veronica-scratch-rainier/swarm_august2023/results_cc_seis_test_noisefloor/CC_5sec-tem_2023-08-23_21.00-2023-11-23_21.00/detecciones_MAD_15/20230828T015856_detections_MAD15.csv",
+      "bytes": 2405,
+      "sha256": "2fd46459a7f12ee799879b4768ac9c6a96a196c57d41b686f2c686e52f0f6e4e",
+      "rows": 51
+    },
+    {
+      "path": "/data/data4/veronica-scratch-rainier/swarm_august2023/results_cc_seis_test_noisefloor/CC_5sec-tem_2023-08-23_21.00-2023-11-23_21.00/detecciones_MAD_15/20230828T024456_detections_MAD15.csv",
+      "bytes": 2025,
+      "sha256": "cca3e4b9f7d2975fa75a8cf04cdb00904b406dd3052f432852ad6beabda20a9d",
+      "rows": 43
+    },
+    {
+      "path": "/data/data4/veronica-scratch-rainier/swarm_august2023/results_cc_seis_test_noisefloor/CC_5sec-tem_2023-08-23_21.00-2023-11-23_21.00/detecciones_MAD_15/20230828T042820_detections_MAD15.csv",
+      "bytes": 2687,
+      "sha256": "aca774af5b958d8fc7e1700e74a11b17dfb36ad69efd03810ccc832435004739",
+      "rows": 57
+    },
+    {
+      "path": "/data/data4/veronica-scratch-rainier/swarm_august2023/results_cc_seis_test_noisefloor/CC_5sec-tem_2023-08-23_21.00-2023-11-23_21.00/detecciones_MAD_15/20230828T081442_detections_MAD15.csv",
+      "bytes": 3015,
+      "sha256": "b0c7c8a91d7cd150c3ba147d67c5d9b7f2c9b1b0e17e1075012fb74a0905198d",
+      "rows": 64
+    },
+    {
+      "path": "/data/data4/veronica-scratch-rainier/swarm_august2023/results_cc_seis_test_noisefloor/CC_5sec-tem_2023-08-23_21.00-2023-11-23_21.00/detecciones_MAD_15/20230828T102521_detections_MAD15.csv",
+      "bytes": 1606,
+      "sha256": "6a3e1cfa6c3f89dc4fc39eddc205cbcf603aed751620748d1e21c1749dee0f4b",
+      "rows": 34
+    },
+    {
+      "path": "/data/data4/veronica-scratch-rainier/swarm_august2023/results_cc_seis_test_noisefloor/CC_5sec-tem_2023-08-23_21.00-2023-11-23_21.00/detecciones_MAD_15/20230828T125831_detections_MAD15.csv",
+      "bytes": 1930,
+      "sha256": "ff3c30ab2d662002d84f0d2be749e4c1a6de98c7d59f498c12a1d72e855ff20a",
+      "rows": 41
+    },
+    {
+      "path": "/data/data4/veronica-scratch-rainier/swarm_august2023/results_cc_seis_test_noisefloor/CC_5sec-tem_2023-08-23_21.00-2023-11-23_21.00/detecciones_MAD_15/20230828T184759_detections_MAD15.csv",
+      "bytes": 2593,
+      "sha256": "2837ab0932f2da7782190d200338a5d2c18f57a9c2914702048275e6241453cb",
+      "rows": 55
+    },
+    {
+      "path": "/data/data4/veronica-scratch-rainier/swarm_august2023/results_cc_seis_test_noisefloor/CC_5sec-tem_2023-08-23_21.00-2023-11-23_21.00/detecciones_MAD_15/20230828T215159_detections_MAD15.csv",
+      "bytes": 2871,
+      "sha256": "6435d9e26474cf49c44c4f57e283ddee6c460ddc7cfb2eb96fe2eb30d416b575",
+      "rows": 61
+    },
+    {
+      "path": "/data/data4/veronica-scratch-rainier/swarm_august2023/results_cc_seis_test_noisefloor/CC_5sec-tem_2023-08-23_21.00-2023-11-23_21.00/detecciones_MAD_15/20230828T221103_detections_MAD15.csv",
+      "bytes": 2169,
+      "sha256": "bc51665c86969f0bf1023d6cfb2abd0ccf954cfa22174300db0a60d43cec4ada",
+      "rows": 46
+    },
+    {
+      "path": "/data/data4/veronica-scratch-rainier/swarm_august2023/results_cc_seis_test_noisefloor/CC_5sec-tem_2023-08-23_21.00-2023-11-23_21.00/detecciones_MAD_15/20230829T030757_detections_MAD15.csv",
+      "bytes": 1605,
+      "sha256": "b5889d123982e3f0b5315526419379550edff0515fd8f06c7dc37c6a2f9b275e",
+      "rows": 34
+    },
+    {
+      "path": "/data/data4/veronica-scratch-rainier/swarm_august2023/results_cc_seis_test_noisefloor/CC_5sec-tem_2023-08-23_21.00-2023-11-23_21.00/detecciones_MAD_15/20230829T050709_detections_MAD15.csv",
+      "bytes": 107,
+      "sha256": "efe1bee12c04874e3997718e2bd352a1921a619baba9e0d2d9d755f521fe4edb",
+      "rows": 2
+    },
+    {
+      "path": "/data/data4/veronica-scratch-rainier/swarm_august2023/results_cc_seis_test_noisefloor/CC_5sec-tem_2023-08-23_21.00-2023-11-23_21.00/detecciones_MAD_15/20230829T052549_detections_MAD15.csv",
+      "bytes": 2734,
+      "sha256": "20b52e16ebe84b87c5e87a717024b41a671704125a12ac828dc7f0f028a03e52",
+      "rows": 58
+    },
+    {
+      "path": "/data/data4/veronica-scratch-rainier/swarm_august2023/results_cc_seis_test_noisefloor/CC_5sec-tem_2023-08-23_21.00-2023-11-23_21.00/detecciones_MAD_15/20230829T054948_detections_MAD15.csv",
+      "bytes": 1889,
+      "sha256": "51d47e96eecd84780f338e9d18627ee1a355a58d90de8bbd03af4e40e1321eb3",
+      "rows": 40
+    },
+    {
+      "path": "/data/data4/veronica-scratch-rainier/swarm_august2023/results_cc_seis_test_noisefloor/CC_5sec-tem_2023-08-23_21.00-2023-11-23_21.00/detecciones_MAD_15/20230829T055432_detections_MAD15.csv",
+      "bytes": 60,
+      "sha256": "a2c0a3804b73409ed43ddec38d3a91773492db9ad0ed5e5444a8fcc73ed6646c",
+      "rows": 1
+    },
+    {
+      "path": "/data/data4/veronica-scratch-rainier/swarm_august2023/results_cc_seis_test_noisefloor/CC_5sec-tem_2023-08-23_21.00-2023-11-23_21.00/detecciones_MAD_15/20230829T074459_detections_MAD15.csv",
+      "bytes": 3018,
+      "sha256": "ac786b7cdf8ef9d817e7f76b7152d0a3a28d6f83189cb4d8cee0157ec1955c07",
+      "rows": 64
+    },
+    {
+      "path": "/data/data4/veronica-scratch-rainier/swarm_august2023/results_cc_seis_test_noisefloor/CC_5sec-tem_2023-08-23_21.00-2023-11-23_21.00/detecciones_MAD_15/20230829T102144_detections_MAD15.csv",
+      "bytes": 2170,
+      "sha256": "52b675ce91b16643ecaa6a7436bbcdc183d8acf51b33756062aec702d6bccc03",
+      "rows": 46
+    },
+    {
+      "path": "/data/data4/veronica-scratch-rainier/swarm_august2023/results_cc_seis_test_noisefloor/CC_5sec-tem_2023-08-23_21.00-2023-11-23_21.00/detecciones_MAD_15/20230830T005110_detections_MAD15.csv",
+      "bytes": 435,
+      "sha256": "c54d5d7826f785499ac83d1ec61d538816ed9243ce074ec68e1eb83160e5425a",
+      "rows": 9
+    },
+    {
+      "path": "/data/data4/veronica-scratch-rainier/swarm_august2023/results_cc_seis_test_noisefloor/CC_5sec-tem_2023-08-23_21.00-2023-11-23_21.00/detecciones_MAD_15/20230830T055949_detections_MAD15.csv",
+      "bytes": 1843,
+      "sha256": "b26b6a0f5c82b2417776fc5107dc62b0e88e9ca71bd058c17323129f043923be",
+      "rows": 39
+    },
+    {
+      "path": "/data/data4/veronica-scratch-rainier/swarm_august2023/results_cc_seis_test_noisefloor/CC_5sec-tem_2023-08-23_21.00-2023-11-23_21.00/detecciones_MAD_15/20230830T061326_detections_MAD15.csv",
+      "bytes": 2266,
+      "sha256": "241ba3a3a854c4a5c8d00429743356c925c547a9a8c9da91ce08e7c7f00839c6",
+      "rows": 48
+    },
+    {
+      "path": "/data/data4/veronica-scratch-rainier/swarm_august2023/results_cc_seis_test_noisefloor/CC_5sec-tem_2023-08-23_21.00-2023-11-23_21.00/detecciones_MAD_15/20230830T103214_detections_MAD15.csv",
+      "bytes": 13,
+      "sha256": "ee13ec3134cc1632aebf99993437a6c02052024fbd7e0271af4a7088f90f6376",
+      "rows": 0
+    },
+    {
+      "path": "/data/data4/veronica-scratch-rainier/swarm_august2023/results_cc_seis_test_noisefloor/CC_5sec-tem_2023-08-23_21.00-2023-11-23_21.00/detecciones_MAD_15/20230830T155806_detections_MAD15.csv",
+      "bytes": 1468,
+      "sha256": "2e087b802fc844b31fee813e78291ae033bcf5f56396bf4b1e39015f403bcd17",
+      "rows": 31
+    }
+  ],
+  "station_order": [
+    "CC-KAUT-BHZ",
+    "UW-LON-HHZ",
+    "CC-MILD-BHZ",
+    "CC-PARA-BHZ",
+    "CC-MILD-BHZ",
+    "UW-RER-HHZ"
+  ],
+  "unique_station_count": 5,
+  "column_count": 6,
+  "settings": {
+    "target_fs_hz": 50.0,
+    "bandpass_hz": [
+      2.0,
+      10.0
+    ],
+    "filter_corners": 4,
+    "zerophase": true,
+    "template_seconds": 5,
+    "match_start_utc": "2023-08-23T21:00:00",
+    "match_end_utc": "2023-11-23T21:00:00",
+    "minimum_active_columns": 3,
+    "lag_half_width_seconds": 2.0,
+    "block_seconds": 86400,
+    "threshold": "median + 15 * median(abs(cc - median(cc)))",
+    "deduplication_seconds": 6,
+    "deduplication": "Consecutive-gap chaining; keep maximum CC in each cluster."
+  },
+  "existing_catalog": {
+    "repository_path": "text-file/catalogs/TM_stations_92.csv",
+    "rows": 92,
+    "source_path": "/data/data4/veronica-scratch-rainier/swarm_august2023/results_cc_seis_test_noisefloor/CC_5sec-tem_2023-08-23_21.00-2023-11-23_21.00/detecciones_MAD_15/detecciones_global_dedup_6s.csv",
+    "source_sha256": "74a0fee6b866653cd7167cc45a9b08be17e68914cfa64f26645af5738dd8a5e6",
+    "repository_sha256": "74a0fee6b866653cd7167cc45a9b08be17e68914cfa64f26645af5738dd8a5e6",
+    "all_parsed_fields_equal": true,
+    "byte_identical": true
+  },
+  "saved_hit_rows": 2154,
+  "validation": {
+    "source_ast_checked": true,
+    "full_template_matching_rerun": false,
+    "saved_catalog_reproduction": {
+      "input_hit_rows": 2154,
+      "output_events": 92,
+      "output_sha256": "10d3a530f3012338ec4e4b79c6b859ce0b2c31979a9ff6fe2c443e70c9404ee0",
+      "all_parsed_fields_identical": false,
+      "byte_identical": false,
+      "note": "Any CC text differences are solely pandas float read/write rounding; time, template and source selection identical."
+    }
+  }
+}
