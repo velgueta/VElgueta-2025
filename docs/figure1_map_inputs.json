@@ -1,0 +1,223 @@
+{
+  "panel": "Figure 1b",
+  "panel_author": "Veronica Gaete-Elgueta (confirmed by author)",
+  "notebook": "notebooks/Map_seisRainier.ipynb",
+  "notebook_sha256": "860d167dc9b2d7035a2c5e729df55b7240d1ea34cbcc2ead8f1f6adf0c1742c7",
+  "inputs": {
+    "main_catalog": {
+      "path": "text-file/pnsn_event_export_20240613.csv",
+      "bytes": 62773,
+      "sha256": "c83e456d8010b0fa6ad7519e99a262554886c556097ba79b5f026673044ff898",
+      "rows": 487,
+      "columns": [
+        "Evid",
+        "Magnitude",
+        "Magnitude Type",
+        "Epoch(UTC)",
+        "Time UTC",
+        "Time Local",
+        "Distance From",
+        "Lat",
+        "Lon",
+        "Depth Km",
+        "Depth Mi"
+      ]
+    },
+    "swarm_overlay": {
+      "path": "text-file/fig1b_swarm_events.csv",
+      "bytes": 6157,
+      "sha256": "de8898a39dd20e25df3d186ccf3621e348d60b8b41af51f1aa0a74589cebc5a7",
+      "rows": 47,
+      "columns": [
+        "Evid",
+        "Magnitude",
+        "Magnitude Type",
+        "Epoch(UTC)",
+        "Time UTC",
+        "Time Local",
+        "Distance From",
+        "Lat",
+        "Lon",
+        "Depth Km",
+        "Depth Mi"
+      ]
+    },
+    "template_overlay": {
+      "path": "text-file/fig1b_template_event.csv",
+      "bytes": 229,
+      "sha256": "5e98fe2482ce927b4d4bb6859910b6a3015f104980f4d16f261ee695de594859",
+      "rows": 1,
+      "columns": [
+        "Evid",
+        "Magnitude",
+        "Magnitude Type",
+        "Epoch(UTC)",
+        "Time UTC",
+        "Time Local",
+        "Distance From",
+        "Lat",
+        "Lon",
+        "Depth Km",
+        "Depth Mi"
+      ]
+    },
+    "station_inventory": {
+      "path": "text-file/MtRainier_seis.txt",
+      "bytes": 4795,
+      "sha256": "337adac4cbfc40d5914982a2dadf63ad824f68b0d2067c3aeec1cbbcc5020c68",
+      "rows": 48,
+      "columns": [
+        "#Network",
+        "Station",
+        "Latitude",
+        "Longitude",
+        "Elevation",
+        "Sitename",
+        "StartTime",
+        "EndTime"
+      ]
+    },
+    "cable_locations": {
+      "path": "text-file/Paradise2NisquallyEntrace_Channels.csv",
+      "bytes": 341852,
+      "sha256": "f2093f7aa9ca859f4a4860b06c38ec437dd76b1e16a445e38cbd2180cd44ef20",
+      "rows": 4494,
+      "columns": [
+        "Channel",
+        "Optical Distance [m]",
+        "Latitude [\u00b0]",
+        "Longitude [\u00b0]",
+        "Elevation [m]",
+        "x [m]",
+        "y [m]",
+        "Uncertainty [m]",
+        "Distance along road [m]",
+        "Azimuth [\u00b0]",
+        "Pick",
+        "Direction []"
+      ]
+    }
+  },
+  "events": {
+    "main_catalog": {
+      "rows": 487,
+      "unique_event_ids": 487,
+      "observed_first_event_utc": "2023-08-25T06:01:39Z",
+      "observed_last_event_utc": "2024-06-11T04:05:45Z",
+      "event_centers_inside_region": 469,
+      "magnitude_range": [
+        0.0,
+        3.1
+      ],
+      "depth_km_range": [
+        -2.7,
+        17.6
+      ]
+    },
+    "swarm_overlay": {
+      "rows": 47,
+      "unique_event_ids": 47,
+      "observed_first_event_utc": "2023-08-26T07:18:19Z",
+      "observed_last_event_utc": "2023-08-30T15:58:06Z",
+      "event_centers_inside_region": 47,
+      "magnitude_range": [
+        -0.4,
+        2.9
+      ],
+      "depth_km_range": [
+        -2.6,
+        10.8
+      ]
+    },
+    "template_overlay": {
+      "rows": 1,
+      "unique_event_ids": 1,
+      "observed_first_event_utc": "2023-08-27T10:10:23Z",
+      "observed_last_event_utc": "2023-08-27T10:10:23Z",
+      "event_centers_inside_region": 1,
+      "magnitude_range": [
+        2.9,
+        2.9
+      ],
+      "depth_km_range": [
+        9.7,
+        9.7
+      ]
+    }
+  },
+  "layer_accounting": {
+    "total_event_rows_passed_to_plot_calls": 535,
+    "unique_event_ids_across_layers": 488,
+    "swarm_ids_also_in_main": 46,
+    "template_ids_also_in_main": 1,
+    "deduplication_applied_by_map_code": false,
+    "note": "Overlays repeat plotting layers; row totals are not counts of additional earthquakes."
+  },
+  "station_accounting": {
+    "input_rows": 48,
+    "unique_network_station_ids": 48,
+    "rows_passed_to_plot_call": 48,
+    "station_centers_inside_region": 40,
+    "epoch_audit_window_start_utc": "2023-08-23T00:00:00Z",
+    "epoch_audit_window_end_exclusive_utc": "2024-06-14T00:00:00Z",
+    "epochs_overlapping_paper_map_period": 33,
+    "epochs_outside_paper_map_period": 15,
+    "outside_period_ids": [
+      "CC.SR41",
+      "UW.ASF",
+      "UW.DLR",
+      "UW.FGM",
+      "UW.GRL",
+      "UW.MHL",
+      "UW.RSH",
+      "UW.RSU",
+      "UW.RVC",
+      "UW.RVN",
+      "UW.WCR",
+      "UW.WI2",
+      "UW.WPS",
+      "UW.WPW",
+      "UW.XTL"
+    ],
+    "epoch_filter_applied_by_map_code": false,
+    "short_station_list_used_for_plot": false
+  },
+  "cable_accounting": {
+    "input_channels": 4494,
+    "channels_with_finite_locations": 3191
+  },
+  "plot_settings": {
+    "region_west_east_south_north": [
+      -122.1,
+      -121.45,
+      46.65,
+      47.0
+    ],
+    "projection": "M15c",
+    "relief": {
+      "provider_call": "pygmt.datasets.load_earth_relief",
+      "resolution": "03s",
+      "illumination_azimuth": 315,
+      "transparency": 30
+    },
+    "depth_palette_as_coded": "roma.cpt",
+    "event_symbol_size_formula_as_coded": "0.2 + 0.1 * Magnitude",
+    "legend_symbol_sizes_as_coded": {
+      "M1": 0.4,
+      "M2": 0.5,
+      "M3": 0.6
+    },
+    "event_date_filter_applied": false,
+    "magnitude_filter_applied": false,
+    "depth_filter_applied": false
+  },
+  "assembly": {
+    "figure_1_manually_assembled": true,
+    "figure_1a_author_confirmed": false,
+    "final_assembly_not_a_separate_analysis_notebook_requirement": true
+  },
+  "validation": {
+    "type": "input/source audit only",
+    "native_GMT_render_executed_here": false
+  }
+}

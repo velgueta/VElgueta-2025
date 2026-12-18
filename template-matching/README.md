@@ -1,5 +1,18 @@
 # Template-matching versions under review
 
+## Server source recovered on 17 December 2026
+
+`server_sources/` contains the same-directory server driver/helper snapshot,
+with scientific code unchanged. It is separate from the historical/review
+versions below. Its README documents the 2-10 Hz / 35-km / 18 x MAD settings,
+the source/caption discrepancies, and the unverified legacy DAS time mapping.
+The recovered drivers were not run during collection.
+
+The existing `export_cc_timeseries.py` was used unchanged to produce
+`../text-file/fig8_cc_stations.csv` from self-describing saved station CC results.
+Legacy DAS array files use a different schema and have not been guessed into
+the station dictionary format. See `../docs/server_recovery_report.md`.
+
 This branch stages local files for author review. It does not certify that every
 file is the production version used for the revised manuscript.
 
@@ -31,3 +44,13 @@ file is the production version used for the revised manuscript.
 5. Run a small waveform example with the required data before a full rerun.
 
 No raw-data processing or network waveform downloads were run for this update.
+
+## Recovered Figure 8 DAS table
+
+`export_legacy_das_cc.py` reconstructs the driver's chronological minute-file
+ordering and verifies every raw timestamp against the saved joined timestamp
+vector. It uses the original 250-sample non-overlapping-window rule, including
+discarding incomplete tails. It exports 30-minute extrema plus every CC sample
+at or above 0.07 without recomputing correlations. The recovered table is
+`../text-file/fig8_cc_DAS.csv`; details are in `../docs/das_cc_recovery.json`.
+Both Figure 8 panels have now executed successfully from CSVs.

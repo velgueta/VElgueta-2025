@@ -81,3 +81,9 @@ schemas, and a small run example. Distinguish all-station and five-West runs and
 identify which saved outputs belong to each configuration. Do not include tokens,
 credentials or large waveform archives. Scientific settings should reflect the
 executed workflow, not be inferred from manuscript wording.
+
+## Check of the events on station waveforms
+
+`verify_station_events.py` downloads station waveforms from EarthScope and checks
+whether an event has coherent arrivals. Its results are in `text-file/verification/`
+and are used in Figure S5b.

@@ -1,36 +1,110 @@
 # VElgueta-2025
 
-This repository contains the materials and figures from my DAS research project.
+Code, data tables and figures for the paper:
+
+> Gaete-Elgueta, V. et al. *Distributed Acoustic Sensing on Telecommunication Fiber for Complementary, High-Resolution Seismic Monitoring at Mount Rainier.* Submitted to Seismica.
 
 ![Banner](banner.png)
 
-## About
-
-This project presents earthquake data recorded with Distributed Acoustic Sensing (DAS) at Mount Rainier, WA, as part of my PhD research at the University of Washington. The repository contains figures, event files, and data summaries used in the manuscript *Distributed Acoustic Sensing Records of Earthquakes and Surface Processes at Mount Rainier Volcano* (2025).
-
-## Highlights
-
-- 🌋 Seismic monitoring using dark fiber near Mount Rainier  
-- 📊 Event detection with template matching and cross-correlation  
-- 📁 Publicly available data and waveform plots  
-
-## Repository Structure
+## Structure
 
 ```text
-bridge/             - Python script to compute resonances on the bridge 
-text-files/         - CSV and txt files required to remake key figures  
-notebooks/          - Jupyter Notebooks to summarize and generate paper figures  
-cc/                 - Python scripts for crosscorrelation and autocorrelation
-template-matching/  - Python scripts for template creation and matching  
-banner.png          - Repository banner image  
-README.md           - This file  
+text-file/          CSV and txt tables used by the figures (see text-file/README.md)
+  catalogs/         three-month DAS, station, template-matching and ComCat catalogs
+  verification/     check of the events on station waveforms
+notebooks/          plotting notebooks and panel sources, plus picking and association
+ML/                 phase picking and event verification
+template-matching/  template creation and matching
+cc/                 cross-correlation and autocorrelation
+bridge/             bridge resonance
+figures/            output of the notebooks
 ```
+
+## How to run
+
+```bash
+pip install -r requirements.txt
+jupyter lab
+```
+
+Choose a current figure entry point from the checklist below. For entries with
+the required inputs available, open that notebook and choose **Run All**.
+Figures are written to `figures/`. Other historical or exploratory notebooks
+are retained separately and are not a general Run All workflow.
+
+## Figures
+
+The figure list is anchored to the December Overleaf export. Start with the
+[18-figure code/input checklist](docs/figure_reproducibility_checklist.md), then
+[`docs/december_figure_reproduction.md`](docs/december_figure_reproduction.md)
+for all 18 active figures, exact referenced asset names, runnable notebooks and
+remaining dependencies. The complete inventory and reference hashes are included.
+This branch is a collection in progress, not a claim that every final figure is
+already reproducible.
+
+See [current code and historical versions](docs/current_figure_code.md) for the
+replacement policy: update direct successors in place, retain unrelated work,
+and use one designated plotting entry point per figure (shared for Figures 5/S6).
+
+**From CSV**: runs with the tables in this repository.
+**Needs table**: the plotting code is here, but one table still has to be added.
+**Needs waveforms**: draws DAS or seismometer data, which are in the data archive and not in this repository.
+
+| Figure | Code | Status |
+| --- | --- | --- |
+| 1a Cable orientation | `notebooks/Locate_Cable_Paradise-Ashford.ipynb` | From CSV (without the satellite background and labels) |
+| 1b Seismicity | `notebooks/Map_seisRainier.ipynb` | Panel source and all inputs documented; downloads topography via GMT; see map accountability |
+| 2a, 2b Traffic, snowplow | | Needs waveforms, code not included |
+| 2c Bridge resonance | `bridge/resonances-computing.py`, `bridge/Bridge_plot.ipynb` | Needs waveforms |
+| 3 Earthquake types | `notebooks/plot-regionalandlocal-quakes-paper.ipynb` | Recovered origin-time/strain code; external waveforms |
+| 4 Surface event | | Needs waveforms, code not included |
+| 5 Parameters along the cable | `notebooks/Fig5_S6_amplitudes_from_csv.ipynb` | From recovered CSV; original noise setting documented |
+| 6 Detectability | `notebooks/LDA-plots.ipynb` | From CSV |
+| 7 ELEP picks | `notebooks/Fig7_ELEP_phase_picks.ipynb` | Recovered origin-time code and picks; external waveforms; one-second caption difference preserved |
+| 8 Template matching | `notebooks/Fig8_template_matching_from_csv.ipynb` | From both recovered CSVs; full two-panel notebook executed |
+| 9 Noise correlations | `cc/` | Processing present; plotted panel sources/derived inputs and assembly provenance remain to identify |
+| S1 Time calibration | `notebooks/CC-DASchannels-seismometers.ipynb` | Needs waveforms |
+| S2 Cable burial | | Diagram |
+| S3 Lag over time | `notebooks/FigS3_lag_from_csv.ipynb` | Two saved candidates kept under `text-file/recovered/`; final table/filter selection unresolved |
+| S4 New event | `template-matching/plot_new_event_S4.py` | Needs waveforms |
+| S5 DAS and stations, three months | `notebooks/FigS5_ML_TM_catalogs.ipynb` | From CSV |
+| S6 RMS amplitudes | `notebooks/Fig5_S6_amplitudes_from_csv.ipynb`, `scripts/compose_figure_s6.py` | From recovered CSV; complete panel assembly included |
+| S7 Geological map | | Map from Fiske et al. (1964) |
+| S8 Lidar | `notebooks/LIdar-map.ipynb` | Code and all 17 external lidar tiles located; execution pending |
+| S9 Surface event spectrogram | | Needs waveforms, code not included |
+
+`fig5_S6_channel_amplitudes.csv` can be regenerated with
+`scripts/export_channel_amplitudes.py`, which preserves the calculation from
+`notebooks/plotroad_plusamplitudes_revision_review.ipynb` and reads external
+waveforms and picks. The station table was exported with
+`template-matching/export_cc_timeseries.py`; the DAS table was exported with
+`template-matching/export_legacy_das_cc.py` after verifying every original
+timestamp and the original incomplete-window rule. Both inputs are now included.
+
+The 17 December collection added the station CC table, saved lag candidates,
+and the server TM driver/helper snapshot. See
+[`docs/server_recovery_report.md`](docs/server_recovery_report.md) for recovered
+files, original paths, unresolved figure dependencies and source/caption
+discrepancies. Scientific settings were preserved; the presence of a related
+working notebook does not certify it as the final submitted plotting version.
+
+See [`docs/figure1_map_accountability.md`](docs/figure1_map_accountability.md) for
+the Figure 1b source/input audit and
+[`docs/panel_assembly_provenance.md`](docs/panel_assembly_provenance.md) for the
+author-confirmed workflow of separately prepared and assembled panels. A single
+combined notebook is not required for manually assembled artwork.
+
+## Data
+
+Waveforms: https://dasway.ess.washington.edu/mora/index.html
 
 ## Citation
 
-If you use this repository or data, please cite:
-Gaete-Elgueta, V. et al. (2025). Distributed Acoustic Sensing Records of Earthquakes and Surface Processes at Mount Rainier Volcano. University of Washington Research Repository. [DOI: coming soon]
+Please cite the paper above and this repository: https://doi.org/10.5281/zenodo.15724911
 
-## DATA
-The data is available here: 
-https://dasway.ess.washington.edu/mora/index.html
+The current 200-Hz archive mount is `/1-fnp/petasaur/jbod1/rainier`
+(the historical `p-jbod1` path is obsolete). Set `RAINIER_RAW_ROOT` when using
+another archive mount. The amplitude table was regenerated from one original
+minute, using the preserved 1.5-second windows and 10-second noise offset. See
+`docs/channel_amplitudes_recovery.json`; the December text describes a different
+5-second noise offset, which was not substituted.

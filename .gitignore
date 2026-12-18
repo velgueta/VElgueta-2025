@@ -1,3 +1,6 @@
 notebooks/broadband_picking_association/gamma_banner
 notebooks/broadband_picking_association/pyocto_banner
 notebooks/broadband_picking_association/elep_pick_banner
+
+.DS_Store
+.ipynb_checkpoints/

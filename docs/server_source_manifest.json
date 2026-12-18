@@ -1,0 +1,260 @@
+{
+  "collection_date": "2026-12-17",
+  "server": "sermeq.ess.washington.edu",
+  "server_user": "velgueta",
+  "branch": "figures-csv-docs",
+  "base_commit": "89a995d78a3799b48f83278a72b60eccc670d2c1",
+  "source_folders_read_only": true,
+  "raw_waveforms_copied": false,
+  "entries": [
+    {
+      "repository_path": "template-matching/server_sources/get_analysis_files.py",
+      "source_path": "/home/velgueta/notebooks/project_Mt-Rainier_DAS/Scripts/getanalisisfiles.py",
+      "source_sha256": "f69fd5af2b200e8a850fab0d9cc9ed41d5ca9015fdd39d8ed28aa5b9e60305ac",
+      "repository_sha256": "3bb90dcc462f242b873959b0b05a91b0a20a9665b874e726bf029e606aeeb7ab",
+      "transformation": "Removed comments and trailing whitespace. Renamed getanalisisfiles.py and its driver import to get_analysis_files.py. Translated one Spanish diagnostic message in template_maker2.py. Scientific parameters and calculations are unchanged.",
+      "status": "recovered server source snapshot; not executed",
+      "python_ast_unchanged_except_helper_import_diagnostic_and_docstring_whitespace": true
+    },
+    {
+      "repository_path": "template-matching/server_sources/main_template_matching_algorithm_julian.py",
+      "source_path": "/home/velgueta/notebooks/project_Mt-Rainier_DAS/Scripts/main_template_matching_algorithm-julian.py",
+      "source_sha256": "a3ad7273929242b21e20c68f9d3885dd0d73874d123b01dca6d3912390064234",
+      "repository_sha256": "2772f9e77a89104940323fe650e1b8abb4cbeb18b5d5d0eddd7e7d608ddaea56",
+      "transformation": "Removed comments and trailing whitespace. Renamed getanalisisfiles.py and its driver import to get_analysis_files.py. Translated one Spanish diagnostic message in template_maker2.py. Scientific parameters and calculations are unchanged.",
+      "status": "recovered server source snapshot; not executed",
+      "python_ast_unchanged_except_helper_import_diagnostic_and_docstring_whitespace": true
+    },
+    {
+      "repository_path": "template-matching/server_sources/templatematching.py",
+      "source_path": "/home/velgueta/notebooks/project_Mt-Rainier_DAS/Scripts/templatematching.py",
+      "source_sha256": "ad3ac274d4326076d71bb423168eb67fea2968a47afef8f6c7a2ee9998d53f31",
+      "repository_sha256": "3f4c14b2c900fb42d7c19ab09046abd536239ee1e88f23b3334b776275780657",
+      "transformation": "Removed comments and trailing whitespace. Renamed getanalisisfiles.py and its driver import to get_analysis_files.py. Translated one Spanish diagnostic message in template_maker2.py. Scientific parameters and calculations are unchanged.",
+      "status": "recovered server source snapshot; not executed",
+      "python_ast_unchanged_except_helper_import_diagnostic_and_docstring_whitespace": true
+    },
+    {
+      "repository_path": "template-matching/server_sources/template_maker2.py",
+      "source_path": "/home/velgueta/notebooks/project_Mt-Rainier_DAS/Scripts/template_maker2.py",
+      "source_sha256": "b2c2a80dfc12a10463485b89188ac177b998ff65a46018edae720705b9acc62b",
+      "repository_sha256": "df1c54f06113f3798705a349bf7fc1cfbdccc26e64d852de61958def430fa538",
+      "transformation": "Removed comments and trailing whitespace. Renamed getanalisisfiles.py and its driver import to get_analysis_files.py. Translated one Spanish diagnostic message in template_maker2.py. Scientific parameters and calculations are unchanged.",
+      "status": "recovered server source snapshot; not executed",
+      "python_ast_unchanged_except_helper_import_diagnostic_and_docstring_whitespace": true
+    },
+    {
+      "repository_path": "text-file/recovered/figS3_lag_times_unverified.csv",
+      "source_path": "/data/data4/veronica-scratch-rainier/shift-time/all-quakes-3months-nofilter-034.csv",
+      "source_sha256": "6f09fa9e17a16ccf90ebe38b0db268397fce2f2acc4cf286022b84a2e2ccae94",
+      "repository_sha256": "6f09fa9e17a16ccf90ebe38b0db268397fce2f2acc4cf286022b84a2e2ccae94",
+      "rows": 71,
+      "finite_median_lag_rows": 42,
+      "transformation": "Byte-identical copy stored as an unverified candidate; not installed as the final S3 input.",
+      "status": "saved source candidate; final-figure filter selection unresolved"
+    },
+    {
+      "repository_path": "text-file/fig8_cc_stations.csv",
+      "source_path": "/data/data4/veronica-scratch-rainier/swarm_august2023/results_cc_seis_test_noisefloor/CC_5sec-tem_2023-08-23_21.00-2023-11-23_21.00/20230827T101023",
+      "source_type": "saved cc_*.npy correlation dictionaries, not waveforms",
+      "repository_sha256": "b85b932ce22f5d05173aeb4842ad57883ce7eab917fce8c99ac0b08d3a1edf22",
+      "bytes": 285612,
+      "plotting_rows": 8160,
+      "finite_input_windows": 1463482,
+      "threshold": 0.55,
+      "exporter": "template-matching/export_cc_timeseries.py",
+      "exporter_sha256": "63d4e93b7af6ac7e7d48331c48d5a7f59af2a2b0065ce9113ee19cac9a02a8a2",
+      "transformation": "Existing repository exporter: 30-minute minima/maxima and all windows >=0.55; existing timestamp and CC output formats retained.",
+      "status": "exported and verified against the remote output hash"
+    },
+    {
+      "repository_path": "notebooks/server_sources/Station_template_CC_plot.ipynb",
+      "source_path": "/home/velgueta/notebooks/RainierDas/TM-seismometerdata/templates-seismometers.ipynb",
+      "source_sha256": "32c4128af6ed596e20b6782180abece6e580e7c7aad9f8b3350c0176cc484ae3",
+      "source_cell_indices_zero_based": [
+        27
+      ],
+      "repository_sha256": "3246e30247feeca972af3865b037632183b8789c4cf621cb28b74a7ba3949e8f",
+      "transformation": "Extracted original CC-plot cell, cleared outputs, added English provenance, and redirected only output PNG into repository figures/.",
+      "status": "source syntax validated; no large-cache plot rerun"
+    },
+    {
+      "repository_path": "text-file/recovered/lag_times_visual_review_257.csv",
+      "source_path": "/Users/veronicaage/Downloads/all-quakes-3months-nofilter-034_visualcorrected - all-quakes-3months-nofilter-034.csv",
+      "source_location": "author Mac Downloads; found during December manuscript audit",
+      "source_sha256": "c39519c662b08c7f211605967ad71bc9f5c0f1971074aaec67f6ddc2d8b85a23",
+      "repository_sha256": "370a3fae15f970b8acfcdad81e444992f55eb28ccc6da515b8b1c9a8c04199b1",
+      "rows": 257,
+      "bytes": 27065,
+      "transformation": "Copied under an English filename and normalized CRLF line endings to LF; every parsed CSV field and original review flag verified unchanged.",
+      "status": "manual-review candidate; not verified as final S3 input"
+    },
+    {
+      "repository_path": "text-file/fig5_S6_channel_amplitudes.csv",
+      "repository_sha256": "6dc72a65cf42501020737fe4b20433ce7bf8c72aa2311fe80ca1df2cb24eb99f",
+      "source_type": "original 200-Hz minute and preserved phase-pick/RMS notebook calculation",
+      "provenance_file": "docs/channel_amplitudes_recovery.json",
+      "rows": 3191,
+      "bytes": 276287,
+      "transformation": "Original calculations/settings preserved; current input mount and per-block timestamp mapping verified.",
+      "status": "exported and plotting notebook executed successfully"
+    },
+    {
+      "repository_path": "text-file/fig8_cc_DAS.csv",
+      "repository_sha256": "c98ecb8bc350e628164078d350c93979ce1dcd8b332e6dea0598212ce9b5c4b2",
+      "source_type": "saved original correlations, with every input timestamp verified against joined vector",
+      "provenance_file": "docs/das_cc_recovery.json",
+      "rows": 8536,
+      "bytes": 303009,
+      "transformation": "Original calculations/settings preserved; current input mount and per-block timestamp mapping verified.",
+      "status": "exported and plotting notebook executed successfully"
+    },
+    {
+      "repository_path": "text-file/phase_picks/ELEP_2023-08-27_10-10.csv",
+      "source_path": "/home/velgueta/notebooks/RainierDas/Notebooks/Phase-picking/pickerbyhour_2023-08-27_10/file_2023-08-27_10-10.csv",
+      "source_sha256": "dbc1b79a6162adebed0e49a6fa659d703c24ad5e506eb572771fad8edd87d512",
+      "repository_sha256": "dbc1b79a6162adebed0e49a6fa659d703c24ad5e506eb572771fad8edd87d512",
+      "bytes": 219488,
+      "transformation": "Byte-identical copy of original phase-pick CSV.",
+      "status": "used successfully by recovered Figure 7 notebook on server"
+    },
+    {
+      "repository_path": "text-file/phase_picks/ELEP_2023-08-27_10-11.csv",
+      "source_path": "/home/velgueta/notebooks/RainierDas/Notebooks/Phase-picking/pickerbyhour_2023-08-27_10/file_2023-08-27_10-11.csv",
+      "source_sha256": "8b021a2b686b134f5c8500460a020c1fbff7b25b6eb096063755a1a71a5baa15",
+      "repository_sha256": "8b021a2b686b134f5c8500460a020c1fbff7b25b6eb096063755a1a71a5baa15",
+      "bytes": 14312,
+      "transformation": "Byte-identical copy of original phase-pick CSV.",
+      "status": "used successfully by recovered Figure 7 notebook on server"
+    },
+    {
+      "repository_path": "text-file/phase_picks/ELEP_2023-08-27_10-33.csv",
+      "source_path": "/home/velgueta/notebooks/RainierDas/Notebooks/Phase-picking/pickerbyhour_2023-08-27_10/file_2023-08-27_10-33.csv",
+      "source_sha256": "0a14a3dbb319377d5d6318137a1d9b14a9f578d0032cd69ed78960a4e8503e87",
+      "repository_sha256": "0a14a3dbb319377d5d6318137a1d9b14a9f578d0032cd69ed78960a4e8503e87",
+      "bytes": 17159,
+      "transformation": "Byte-identical copy of original phase-pick CSV.",
+      "status": "used successfully by recovered Figure 7 notebook on server"
+    },
+    {
+      "repository_path": "text-file/phase_picks/ELEP_2023-08-27_10-57.csv",
+      "source_path": "/home/velgueta/notebooks/RainierDas/Notebooks/Phase-picking/pickerbyhour_2023-08-27_10/file_2023-08-27_10-57.csv",
+      "source_sha256": "8dff3e22fdb246f13fe7e1140a7cf68b3cc0661c0780a9b4d5746b25cf799780",
+      "repository_sha256": "8dff3e22fdb246f13fe7e1140a7cf68b3cc0661c0780a9b4d5746b25cf799780",
+      "bytes": 30658,
+      "transformation": "Byte-identical copy of original phase-pick CSV.",
+      "status": "used successfully by recovered Figure 7 notebook on server"
+    },
+    {
+      "repository_path": "notebooks/plot-regionalandlocal-quakes-paper.ipynb",
+      "source_path": "/home/velgueta/notebooks/das-stuff2/plot-regionalandlocal-quakes-paper.ipynb",
+      "source_sha256": "8c9cd235422f053d6f3a44829641687804433f4a41f9110287812e69bd91d640",
+      "source_cell_indices_zero_based": [
+        4
+      ],
+      "repository_sha256": "bcda19e1e7a17a200356482f460d4118150c90114f5525702cb77db638264b1e",
+      "transformation": "Recovered origin-time/strain plot; comments/docstrings kept in English; configurable input/output locations. Original calculations, filters, channels and times preserved. Replaces the earlier phase/minute-time plot at its existing canonical repository path; the temporary Fig3_earthquake_waveforms.ipynb duplicate was removed.",
+      "status": "executed successfully on server using external 200-Hz files; output preview visually inspected"
+    },
+    {
+      "repository_path": "notebooks/Fig7_ELEP_phase_picks.ipynb",
+      "source_path": "/home/velgueta/notebooks/RainierDas/Notebooks/Phase-picking/Phasepicking-plots.ipynb",
+      "source_sha256": "142ce3517620e53e23e2e63524c42f229a735908177bf8f1e15c624f985c3e03",
+      "source_cell_indices_zero_based": [
+        6
+      ],
+      "repository_sha256": "a3c36a867cc5ddd4a464e51e07880aa350e980a32405d5a10131893f7d1c80b9",
+      "transformation": "Recovered origin-time/strain plot; comments/docstrings kept in English; configurable input/output locations. Original calculations, filters, channels and times preserved.",
+      "status": "executed successfully on server using external 200-Hz files; output preview visually inspected"
+    },
+    {
+      "repository_path": "scripts/export_channel_amplitudes.py",
+      "repository_sha256": "c2e965c592a0a5b16383672175c0efd74ab4b35e981e12efbebfa826b0da09fb",
+      "status": "executed successfully",
+      "source_type": "preserved calculation export or non-scientific figure assembly; documented in module docstring"
+    },
+    {
+      "repository_path": "scripts/compose_figure_s6.py",
+      "repository_sha256": "fe0fb252448d78a51656b5f133fa6f2b08acc0d6c46f40b971eb6869ef297d79",
+      "status": "executed successfully",
+      "source_type": "preserved calculation export or non-scientific figure assembly; documented in module docstring"
+    },
+    {
+      "repository_path": "template-matching/export_legacy_das_cc.py",
+      "repository_sha256": "2c8259862fd9b4f12e2d57f5f962e2c89c7fb5a6c0305b9ec0953b7bb2ab2fda",
+      "status": "executed successfully",
+      "source_type": "preserved calculation export or non-scientific figure assembly; documented in module docstring"
+    },
+    {
+      "repository_path": "notebooks/LIdar-map.ipynb",
+      "source_git_commit": "b6f659d",
+      "source_sha256": "9310a81058aa7883ced90ddcd4fde5de65ffe97d92b09fc213fd5973c493d934",
+      "repository_sha256": "69cf458fd620ffc1c7e582782b292979064963d8c2ac9f94b641ee083fd96ed5",
+      "transformation": "Configurable input paths, outputs redirected into figures/, and removal of stray standalone r expression. Numerical settings and computation preserved.",
+      "status": "source compiled and external inputs located; raster computation not executed"
+    },
+    {
+      "repository_path": "text-file/fig1b_swarm_events.csv",
+      "source_path": "/home/velgueta/notebooks/project_Mt-Rainier_DAS/Text-files/pnsn_event_export_5dias.csv",
+      "source_sha256": "de8898a39dd20e25df3d186ccf3621e348d60b8b41af51f1aa0a74589cebc5a7",
+      "repository_sha256": "de8898a39dd20e25df3d186ccf3621e348d60b8b41af51f1aa0a74589cebc5a7",
+      "bytes": 6157,
+      "transformation": "Byte-identical copy under an English filename; restored input layer from authoring Map_seisRainier notebook.",
+      "status": "input integrity and plotting-call provenance checked; no new catalog query"
+    },
+    {
+      "repository_path": "text-file/fig1b_template_event.csv",
+      "source_path": "/home/velgueta/notebooks/project_Mt-Rainier_DAS/Text-files/Template-location.csv",
+      "source_sha256": "5e98fe2482ce927b4d4bb6859910b6a3015f104980f4d16f261ee695de594859",
+      "repository_sha256": "5e98fe2482ce927b4d4bb6859910b6a3015f104980f4d16f261ee695de594859",
+      "bytes": 229,
+      "transformation": "Byte-identical copy under an English filename; restored input layer from authoring Map_seisRainier notebook.",
+      "status": "input integrity and plotting-call provenance checked; no new catalog query"
+    },
+    {
+      "repository_path": "notebooks/Map_seisRainier.ipynb",
+      "source_path": "/Users/veronicaage/Downloads/Map_seisRainier.ipynb",
+      "source_sha256": "863f6c7494bdf2a1a519d7089d4efbc22c5268e064f73db2e5936fa771f1f191",
+      "repository_sha256": "860d167dc9b2d7035a2c5e729df55b7240d1ea34cbcc2ead8f1f6adf0c1742c7",
+      "transformation": "Restored original swarm/template table reads and plotting calls in portable English notebook. Retained Mac source region, original symbol settings and station selection.",
+      "status": "source/input accountability audited; native GMT render not executed here"
+    },
+    {
+      "repository_path": "scripts/audit_figure1_map_inputs.py",
+      "repository_sha256": "b9a46e3dbfe9256f600b011c5f650f9dc8baed98e5093f6d8553e852b85a40b1",
+      "source_type": "standard-library bookkeeping audit; no map filtering or catalog replacement",
+      "status": "executed; deterministic output verified"
+    }
+  ],
+  "validation": {
+    "checks": [
+      "All seven source/destination hashes verified; recovered Python ASTs match originals except documented import/diagnostic translation and docstring whitespace; source notebook schema and code syntax valid, outputs cleared.",
+      "CSV schema/content checks: 8,160 sorted finite station CC rows, 59 windows >=0.55; 71 lag rows, 42 finite medians. Both CSVs <5 MB.",
+      "S3 plotting code executed in a temporary copy with the 71-row candidate at the expected input path, before that candidate was separated from final inputs. This is a compatibility check, not reproduction of final Figure S3.",
+      "FigS5_ML_TM_catalogs.ipynb: all code cells executed successfully in a temporary repository copy; original scientific selections preserved.",
+      "Figure 8 existing read_cc/panel functions executed for station CSV only: 58 threshold windows after excluding maximum/template. Full two-panel figure not run because DAS table is missing.",
+      "Final whitespace cleanup passed an additional AST equality check; git diff --cached --check passed.",
+      "December inventory: all 18 figure code-path entries checked; recovered-source hashes and added notebook schemas checked; unverified S3 candidates are absent from the final-input filename.",
+      "Figure 6 LDA and standalone Figure 8b CSV notebooks executed completely using the pndas environment in a temporary repository copy, producing expected nonempty PNG/PDF outputs. Figure 8 functions match the original notebook AST exactly. No raw-data processing executed.",
+      "Manual-review candidate CSV: normalized CRLF to LF; all parsed fields verified exactly equal to the original, including review flags.",
+      "Recovered 200-Hz input at current jbod1 mount. RMS exporter core is copied from original notebook cells 13,14,15,17,20 with unchanged arithmetic and settings; CSV/output hash verified.",
+      "Figures 5/S6 notebook executed completely from recovered CSV; all four PDF outputs and assembled S6 PDF generated and visually inspected.",
+      "Figure 3 and Figure 7 recovered notebooks executed on server env_obspy in temporary folder in 30.96 and 42.29 seconds; previews inspected; no original source/input files modified.",
+      "DAS CC mapping validated all 387,097,413 original timestamps across 129,049 files against original joined vector. Original 250-sample window rule accounts for 20 unused tail samples across 18 blocks. Export completed in 245.36 seconds.",
+      "Full Figure 8 notebook executed with both recovered CSVs: 94 DAS and 58 station threshold samples after excluding each template maximum. These are single-template CC samples, not catalog counts.",
+      "Lidar source inputs located on Mac: 17 external tiles, 5,903,016,441 bytes total. Existing cable table is byte-identical to the configured original CSV. Input/output paths made configurable and a stray r expression removed; scientific method/settings unchanged. Lidar computation not executed in this pass.",
+      "Final RMS exporter whitespace cleanup leaves its calculation AST exactly equal to original notebook cells. All added/modified CSVs in the PR checked below 5 MB; pre-existing main-branch files are outside this size check.",
+      "Figure 1b panel provenance updated from author clarification. Main catalog/station tables verified byte-identical to server inputs; two original missing overlay tables restored. Standard-library audit records 487 main rows, 47 swarm rows, one template row and 48 station entries without changing selections.",
+      "Map restoration: all six fig.plot calls and literal RR region match the Mac authoring notebook AST exactly. Map audit output regenerated byte-identically; native GMT rendering remains untested locally because libgmt is absent.",
+      "Current-paper code organization: the already tested Figure 3 notebook replaces its older canonical file byte for byte; the temporary station-only Figure 8 notebook is superseded by the tested full two-panel notebook. Mixed exploratory notebooks and distinct raw-data processors remain available outside the current figure entry-point list. No scientific calculations changed in this organization step."
+    ],
+    "raw_processing_executed": true,
+    "full_Figure8_executed": true,
+    "Fig5_S6_executed": true,
+    "known_missing_inputs": [
+      "text-file/figS3_lag_times.csv"
+    ],
+    "raw_processing_scope": "One 200-Hz minute for preserved RMS extraction; six example minutes for Figures 3/7 plots. No association or template-matching reruns.",
+    "checks_are_chronological": true
+  }
+}

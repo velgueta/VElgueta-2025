@@ -5,7 +5,7 @@ from multiprocessing import Pool
 from glob import glob
 from tqdm import tqdm
 import time
-import psutil  # Para verificar la memoria disponible
+import psutil  # to check available memory
 import os
 os.environ['HDF5_USE_FILE_LOCKING'] = 'FALSE'
 import h5py
@@ -24,9 +24,9 @@ def process_file(file):
         return None
 
 def check_memory():
-    # Verifica la memoria disponible en el sistema
+    # Check the available system memory
     memory = psutil.virtual_memory()
-    return memory.available > 1e9  # 1 GB de espacio libre mínimo requerido
+    return memory.available > 1e9  # at least 1 GB free is required
 
 def main():
     file_list1 = glob('/auto/petasaur-wd15/rainier-10-14-2023-drive1/decimator_*')
@@ -39,23 +39,23 @@ def main():
     L_total = len(file_list)
     print(f"Total files to process: {L_total}")
 
-    # Leer un archivo de muestra para conocer las dimensiones
+    # Read one sample file to get the dimensions
     sample_file = file_list[0]
     with h5py.File(sample_file, 'r') as d:
         sample_data = np.array(d['/Acquisition/Raw[0]/RawData'])
         num_rows = sample_data.shape[0]
 
-    # Parámetros de batch
-    batch_size = 200  # Número de archivos a procesar por batch
-    num_batches = (L_total + batch_size - 1) // batch_size  # Número de batches
+    # Batch parameters
+    batch_size = 200  # number of files per batch
+    num_batches = (L_total + batch_size - 1) // batch_size  # number of batches
 
-    mat = np.zeros((num_rows, 0))  # Matriz para almacenar todos los resultados
+    mat = np.zeros((num_rows, 0))  # matrix that stores all the results
 
     start_time = time.time()
 
     for batch_index in range(num_batches):
         if not check_memory():
-            print("Memoria insuficiente. Terminando proceso.")
+            print("Not enough memory. Stopping.")
             break
 
         start_idx = batch_index * batch_size
@@ -67,33 +67,33 @@ def main():
         with Pool() as pool:
             results = list(tqdm(pool.imap(process_file, batch_files), total=len(batch_files)))
 
-        # Filtra resultados válidos
+        # Keep valid results
         batch_mat = np.array([res for res in results if res is not None and res.shape[0] == num_rows]).T
 
         if batch_mat.size == 0:
             print(f"No valid data in batch {batch_index + 1}. Skipping batch.")
             continue
 
-        mat = np.hstack((mat, batch_mat))  # Añade los resultados a la matriz principal
+        mat = np.hstack((mat, batch_mat))  # add the results to the main matrix
 
-        # Guardar resultados intermedios
-        # Cambiar el path para guardar resultados intermedios
-        output_path = '/data/data4/veronica-scratch-rainier/bridge-resonance/intermediate_results_batch_'  # Cambia esta ruta a     donde desees guardar
+        # Save intermediate results
+        # Change this path to save intermediate results
+        output_path = '/data/data4/veronica-scratch-rainier/bridge-resonance/intermediate_results_batch_'  # change this path to where you want to save
         np.save(f'{output_path}{batch_index + 1}.npy', mat)
 
         
 
-    # Generar el eje de frecuencia
+    # Frequency axis
     f = fftshift(fftfreq(num_rows, d=1/200))
 
-    # Generar el eje de tiempo en días
+    # Time axis in days
     y_axis = np.arange(0, mat.shape[1]) / 1440
 
     if mat.size == 0:
         print("No data to plot. Exiting.")
         return
 
-    # Graficar el resultado
+    # Plot the result
     plt.subplots(figsize=(16, 9))
     plt.pcolormesh(f, y_axis, mat.T, vmin=0, vmax=1e3, cmap='gray_r', shading='nearest')
     plt.xlim([0, 20])

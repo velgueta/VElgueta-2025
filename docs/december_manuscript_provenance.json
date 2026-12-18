@@ -1,0 +1,15 @@
+{
+  "archive_filename": "Seismica_MORA_DAS_submission_2_prepareforresbumission (2).zip",
+  "archive_sha256": "e5b10d819f91b074b8583aed85b2587f5ca5d80f3a8623357a633cbafc514a7f",
+  "manuscripts": [
+    {
+      "filename": "main_December26.tex",
+      "sha256": "e5ad621bba0fef08bc648bab2f1cfe89ea89c41a017e78ad8302f0fe373abab9"
+    },
+    {
+      "filename": "supplement_December26.tex",
+      "sha256": "b86f0beca3ddc5f69da6b0f30130f507f6e0f3e489f3f4d4cf8918cacce9ced6"
+    }
+  ],
+  "basis": "Only active figure environments; commented-out figures and unused image assets excluded."
+}

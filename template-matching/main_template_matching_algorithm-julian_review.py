@@ -92,7 +92,7 @@ def build_file_list_julian(start_str: str, end_str: str) -> List[str]:
     return files
 
 # ---------------- A) TEMPLATES (AUGUST) ----------------
-MANUAL_WORKERS = 8  # cámbialo a 8, 16, 32 para tus tests
+MANUAL_WORKERS = 8  # change to 8, 16, 32 for tests
 
 # ---------------- A) TEMPLATES (AUGUST) ----------------
 
@@ -157,14 +157,14 @@ os.makedirs(ts_h5_dir, exist_ok=True)
 
 # run matching (parallel over templates)
 if file_list and template_list:
-    # evitar oversubscription en el cluster
+    # avoid oversubscription on the cluster
     os.environ.setdefault("OMP_NUM_THREADS", "1")
     os.environ.setdefault("OPENBLAS_NUM_THREADS", "1")
     os.environ.setdefault("MKL_NUM_THREADS", "1")
     os.environ.setdefault("NUMEXPR_NUM_THREADS", "1")
     os.environ.setdefault("HDF5_USE_FILE_LOCKING", "FALSE")
 
-    # definir nº de workers (núcleos lógicos) a usar
+    # number of workers (logical cores) to use
     if MANUAL_WORKERS is None:
         workers = min(cpu_count(), len(template_list)) or 1
     else:
@@ -185,7 +185,7 @@ if file_list and template_list:
             samples_per_file, b, a, cc_out
         )
 
-    # medir solo el tiempo del matching paralelo
+    # time only the parallel matching
     t0 = time.perf_counter()
     with Pool(processes=workers) as pool:
         for _ in pool.imap_unordered(_run_chunk, chunks):

@@ -181,7 +181,7 @@ time_utc = convert_timestamps_to_utc(output_file_h5)
 
 base_csv = "/home/velgueta/notebooks/project_Mt-Rainier_DAS/txtfiles"
 
-# Construir el path completo para el directorio de salida
+# Build the full path of the output directory
 
 output_directory = os.path.join(base_csv, f"template_{template_size}sec_csv_results-{start_date_process}-{end_date_process}")
 
@@ -198,10 +198,10 @@ process_folders(full_path, time_utc, matched_files_with_locations,template_size,
 process_folders_and_plot(full_path, fs, time_utc, output_plot_directory, found_files)
 
 
-# Assuming that 'unique_detections_df' se ha cargado o preparado previamente:
+# This assumes that 'unique_detections_df' was already loaded or prepared:
 unique_detections_df = pd.read_csv(os.path.join(output_directory, 'unique_detections.csv'))
 
-# Llamar a la función con los datos necesarios
+# Call the function with the required data
 result_df = compare_detection_times(unique_detections_df, matched_files_with_locations, output_directory)
 
 
